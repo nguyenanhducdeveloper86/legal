@@ -830,6 +830,121 @@ APPS = [
              "change it on."),
         ],
     ),
+    dict(
+        slug="cryptogramquote", name="Cryptogram Quote Puzzle",
+        purpose="Cryptogram Quote Puzzle lets you decode English public-domain quotes by solving a letter substitution cipher.",
+        local=[
+            "300 quotes in Easy, Medium and Hard, bundled with the app.",
+            "Guesses entered on the QWERTY keyboard fill every position with the same coded letter.",
+            "A deduction hint reveals one letter and explains a pattern, such as a contraction or a one-letter word.",
+            "The daily quote is picked from the bundled library using the date on your phone.",
+            "Letter guesses and progress in the main game and daily puzzle are saved on the phone.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the shop. If you reinstall or switch phones, tap Restore Purchases in the shop while "
+             "signed in with the same Apple Account. Optional reward videos remain available."),
+            ("What does a hint show?",
+             "A hint reveals one letter and explains a clue, such as a common letter pattern or a contraction."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking. In the EEA and UK, use Google's consent form to "
+             "choose whether to allow personalised ads. If you decline, you can still see non-personalised ads."),
+            ("Where is my progress?",
+             "On this phone only. There is no game account and no cloud sync."),
+        ],
+    ),
+    dict(
+        slug="logicgrid", name="Logic Grid",
+        purpose="Logic Grid is a deduction puzzle where you use written clues to match items across categories.",
+        local=[
+            "300 puzzles in Easy, Medium and Hard, with three or four categories and four or five items per category.",
+            "Mark a match with a check or rule out a pair with a cross. Automatic cross marks can be turned off.",
+            "Hints point to one grid cell at a time and explain the clue or deduction behind the mark.",
+            "The daily puzzle comes from the bundled library and is picked using the date on your phone.",
+            "Completed puzzles, grid marks and the automatic cross mark setting are saved on the phone.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the shop. If you reinstall or switch phones, tap Restore Purchases in the shop while "
+             "signed in with the same Apple Account. Optional reward videos remain available."),
+            ("Why did crosses appear after I marked a match?",
+             "Automatic cross marks rule out the other matches in that row and column. You can turn them off."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking. In the EEA and UK, use Google's consent form to "
+             "choose whether to allow personalised ads. If you decline, you can still see non-personalised ads."),
+            ("Where is my progress?",
+             "On this phone only. There is no game account and no cloud sync."),
+        ],
+    ),
+    dict(
+        slug="tenpair", name="Ten Pair",
+        purpose="Ten Pair is a number puzzle where you clear a board by pairing equal numbers or numbers that add up to ten.",
+        local=[
+            "300 nine-column boards in three difficulty tiers, with three, four or five starting rows.",
+            "Pairs clear along an open row, column, diagonal or a path that wraps in reading order.",
+            "A free hint points to a legal pair or tells you when you can add more numbers.",
+            "Add Row copies the remaining numbers to the end of the board, up to five times per board.",
+            "The daily board is picked on the phone by date, and your current main and daily boards are saved on the phone.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the shop. If you reinstall or switch phones, tap Restore Purchases in the shop while "
+             "signed in with the same Apple Account."),
+            ("Why won't these two numbers pair?",
+             "They must match or add up to ten, and no uncleared number can block the path. Tap Hint to check for a legal pair."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking. In the EEA and UK, use Google's consent form to "
+             "choose whether to allow personalised ads. If you decline, you can still see non-personalised ads."),
+            ("Where is my progress?",
+             "On this phone only. There is no game account and no cloud sync."),
+        ],
+    ),
+    dict(
+        slug="wordsearch", name="Word Search",
+        purpose="Word Search lets you find hidden words by tracing them across, up, down or diagonally in themed letter grids.",
+        local=[
+            "300 themed grids from 8×8 to 12×12 in Easy, Medium and Hard, plus a rotating daily puzzle from the app bundle.",
+            "Drag along a word from either end to mark it found.",
+            "The word list stays visible, and the free hint highlights the next word in the list and its starting letter.",
+            "The game saves how many puzzles you complete at each difficulty on the phone.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the shop. If you reinstall or switch phones, tap Restore Purchases in the shop while "
+             "signed in with the same Apple Account. Optional reward videos remain available."),
+            ("What does a hint show?",
+             "The free hint highlights a word in the list and its starting letter. An optional reward video can show its full path."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking. In the EEA and UK, use Google's consent form to "
+             "choose whether to allow personalised ads. If you decline, you can still see non-personalised ads."),
+            ("Where is my progress?",
+             "On this phone only. There is no game account and no cloud sync."),
+        ],
+    ),
 ]
 
 
@@ -914,11 +1029,17 @@ def privacy(app: dict) -> str:
 
     if app["ads"]:
         body.append("<h2>Ads</h2>")
-        rewarded = (" and, only when you choose to watch one in exchange for a hint, a rewarded video"
-                    if app.get("rewarded") else "")
+        remove_ads_only = app["prices"].keys() == {"removeads"}
+        if remove_ads_only:
+            formats = "a banner and an occasional interstitial after a finished puzzle."
+            if app.get("rewarded"):
+                formats += " You can also choose to watch a rewarded video."
+        else:
+            rewarded = (" and, only when you choose to watch one in exchange for a hint, a rewarded video"
+                        if app.get("rewarded") else "")
+            formats = f"a banner at the bottom of the game screen, an interstitial after a finished board{rewarded}."
         body.append(
-            "<p>Ads are supplied by Google AdMob: a banner at the bottom of the game screen, an interstitial after a "
-            f"finished board{rewarded}. "
+            f"<p>Ads are supplied by Google AdMob: {formats} "
             "To select and measure those ads, Google may process a device advertising identifier, an IP-derived coarse "
             "location, device type, operating-system version and ad interaction events. We receive aggregate revenue "
             "reports, never personal information about you.</p>"
@@ -931,10 +1052,17 @@ def privacy(app: dict) -> str:
             "that at any time in iOS Settings → Privacy &amp; Security → Tracking, and read Google's practices at "
             f'<a href="{GOOGLE_PARTNER}">{GOOGLE_PARTNER}</a>.</p>'
         )
-        body.append(
-            "<p>Buying the ad-free upgrade stops ad requests being made by the app. It does not delete data Google has "
-            "already collected.</p>"
-        )
+        if remove_ads_only:
+            optional_video = " Optional rewarded videos remain available." if app.get("rewarded") else ""
+            body.append(
+                f"<p>Remove Ads stops banner and interstitial ad requests.{optional_video} "
+                "Google retains data it has already collected under its own privacy policy.</p>"
+            )
+        else:
+            body.append(
+                "<p>Buying the ad-free upgrade stops ad requests being made by the app. It does not delete data Google has "
+                "already collected.</p>"
+            )
 
     if app["analytics"] or app["crash"]:
         body.append("<h2>Firebase</h2>")
@@ -1008,11 +1136,7 @@ def privacy(app: dict) -> str:
 
 
 def purchase_terms(app: dict) -> list[str]:
-    """Pricing prose: the 12 subscription apps, or a catalogue of one-off purchases.
-
-    The games sell Remove Ads, a starter pack and three coin packs — nothing renews, so
-    auto-renewal and cancellation text would describe a product that does not exist.
-    """
+    """Describe subscription plans or the game's one-time purchases."""
     p = app["prices"]
     if app.get("subs", True):
         return [
@@ -1045,12 +1169,21 @@ def purchase_terms(app: dict) -> list[str]:
             f"<p>The lifetime purchase is a single non-consumable payment of {p['lifetime']}. It does not renew, has no "
             "end date and has nothing to cancel. It stays active unless the store refunds it.</p>",
         ]
-    return [
+    rows = [
         "<h2>What you can buy</h2>",
         f"<p>{app['free']}</p>",
         "<p>There is no subscription in this app: nothing renews and there is nothing to cancel. Each purchase below is "
         "charged once to your Apple Account, at the price your App Store storefront shows before you confirm.</p>",
         "<table>\n<thead><tr><th>Purchase</th><th>What it is</th><th>Price</th></tr></thead>\n<tbody>",
+    ]
+    if p.keys() == {"removeads"}:
+        rows += [
+            f"<tr><td>Remove Ads</td><td>One payment, permanent. Stops banners and interstitials.</td>"
+            f"<td>{p['removeads']}</td></tr>",
+            "</tbody></table>",
+        ]
+        return rows
+    return rows + [
         f"<tr><td>Remove Ads</td><td>One payment, permanent; stops every ad format</td><td>{p['removeads']}</td></tr>",
         f"<tr><td>Starter Pack</td><td>One payment, permanent; a coin bundle and five hints, once</td>"
         f"<td>{p['starter']}</td></tr>",
@@ -1088,6 +1221,8 @@ def terms(app: dict) -> str:
             f'<a href="{REPORT_PROBLEM}">{REPORT_PROBLEM}</a>. '
             + ("A refunded purchase stops unlocking Pro; work you already saved on the device is kept.</p>"
                if app.get("subs", True) else
+               "If Apple refunds Remove Ads, banners and interstitials can return. Your puzzle progress stays on the phone.</p>"
+               if app["prices"].keys() == {"removeads"} else
                "A refunded purchase is removed from your Apple Account; coins you already spent and levels you already "
                "cleared on the device are kept.</p>"),
             "<h2>What you may not do</h2>",
@@ -1136,9 +1271,14 @@ def support(app: dict) -> str:
             "<p>Purchases are handled by Apple. On a new phone or after reinstalling, open the purchase screen, tap "
             "<em>Restore Purchases</em>, and make sure the device is signed in with the same Apple Account that bought "
             "it. Purchases cannot be moved between Apple Accounts.</p>",
-            "<h2>Cancel a subscription</h2>",
-            "<p><code>iOS Settings → Apple Account → Subscriptions</code>. Cancelling stops the next renewal and keeps "
-            "access until the paid period ends. Deleting the app does not cancel anything.</p>",
+        ]
+        if app["prices"].keys() != {"removeads"}:
+            body += [
+                "<h2>Cancel a subscription</h2>",
+                "<p><code>iOS Settings → Apple Account → Subscriptions</code>. Cancelling stops the next renewal and keeps "
+                "access until the paid period ends. Deleting the app does not cancel anything.</p>",
+            ]
+        body += [
             "<h2>Refunds</h2>",
             f'<p>We cannot issue refunds — Apple handles all billing. Request one at '
             f'<a href="{REPORT_PROBLEM}">{REPORT_PROBLEM}</a>.</p>',
@@ -1231,11 +1371,12 @@ def main() -> None:
     assert len(slugs) == len(set(slugs)), "duplicate slug"
     generators = {"privacy": privacy, "terms": terms, "support": support}
     for app in APPS:
-        # Subscription apps price weekly...lifetime; the games sell five one-off products
-        # (Remove Ads, starter, three coin packs); catPet sells nothing in this version.
+        # Games sell Remove Ads by itself or alongside a starter pack and three coin packs.
         if app.get("purchases", True):
             if app.get("subs", True):
                 assert app["prices"]["weekly"] and app["prices"]["lifetime"], app["slug"]
+            elif app["prices"].keys() == {"removeads"}:
+                assert app["prices"]["removeads"], app["slug"]
             else:
                 assert all(app["prices"].get(k) for k in
                            ("removeads", "starter", "coins_small", "coins_medium", "coins_large")), app["slug"]
