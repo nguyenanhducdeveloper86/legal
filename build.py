@@ -945,6 +945,65 @@ APPS = [
              "On this phone only. There is no game account and no cloud sync."),
         ],
     ),
+    dict(
+        slug="pure2048", name="Pure 2048",
+        purpose="Pure 2048 is a number puzzle where you slide and merge equal tiles to reach a target.",
+        local=[
+            "Swipe or tap a direction to slide the board. Equal tiles merge, and each tile can merge once per move.",
+            "Classic play uses a 4×4 or 5×5 board and aims for a 2048 tile.",
+            "The app bundles 300 challenges across three difficulty levels and a rotating daily puzzle that works offline.",
+            "Undo is free, and challenges have no timer or move limit.",
+            "The app saves your active board's move history and completed challenges on your phone.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app's Settings. After reinstalling or switching devices, tap Restore Purchases there "
+             "while signed in with the same Apple Account. Optional reward videos remain available."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking. In the EEA and UK, Google's consent form lets "
+             "you decline personalised ads. If you decline, you can still see non-personalised ads."),
+            ("Where is my progress?",
+             "Your progress stays on this device. There is no game account or cloud sync."),
+            ("What does the opening tip show?",
+             "After losing a challenge, you can choose to watch a reward video for the first swipe to try on a fresh board."),
+        ],
+    ),
+    dict(
+        slug="pureblock", name="Pure Block",
+        purpose="Pure Block is a puzzle game where you place shapes on an 8×8 or 10×10 board to clear full rows and columns.",
+        local=[
+            "The pieces come in trays of three and have fixed orientations. Place all three to reveal the next tray.",
+            "After each placement, all completed rows and columns clear together.",
+            "The app bundles 300 challenges across three difficulties and a rotating daily 8×8 puzzle. To solve a board, "
+            "place every piece and clear every starting target.",
+            "In Endless, choose an 8×8 or 10×10 board and play until no piece in the tray fits. Draws are independent of score.",
+            "The app saves your challenge progress and hint balance on your phone.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the Shop. After reinstalling or switching devices, tap Restore Purchases there while "
+             "signed in with the same Apple Account. Optional reward videos remain available."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking. In the EEA and UK, Google's consent form lets "
+             "you decline personalised ads. If you decline, you can still see non-personalised ads."),
+            ("Where is my progress?",
+             "Your progress stays on this device. There is no game account or cloud sync."),
+            ("Can I play offline?",
+             "Yes. Challenges, the daily puzzle and Endless all run on your phone. The optional hint video needs a connection."),
+        ],
+    ),
 ]
 
 
