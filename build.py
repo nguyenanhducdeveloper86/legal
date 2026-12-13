@@ -1076,6 +1076,37 @@ APPS = [
              "reward video need a connection."),
         ],
     ),
+    dict(
+        slug="wordloom", name="Word Loom",
+        purpose="Word Loom is a word-grouping puzzle: sixteen words hide four groups of four that share a theme.",
+        local=[
+            "Sixteen English words split into four groups of four by a shared theme; find every group to solve the board.",
+            "Four wrong guesses lose the board.",
+            "The app bundles 30 grids, and a new grid is chosen each day from the date. Grids from earlier days stay "
+            "replayable.",
+            "There is no account and no sign-in, and your progress is saved on the phone.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99) stops banners and interstitials and "
+             "unlocks no extra content.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases there while signed in "
+             "with the same Apple Account. It only stops ads; every grid stays available either way."),
+            ("How does the daily grid work?",
+             "Each day the app picks a grid from the date, so everyone playing that day gets the same words. Grids from "
+             "earlier days can be replayed."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking. In the EEA and UK, use Google's consent form to "
+             "choose whether to allow personalised ads. If you decline, you can still see non-personalised ads."),
+            ("Where is my progress?",
+             "On this phone only. There is no account and no cloud sync."),
+        ],
+    ),
 ]
 
 
