@@ -1004,6 +1004,78 @@ APPS = [
              "Yes. Challenges, the daily puzzle and Endless all run on your phone. The optional hint video needs a connection."),
         ],
     ),
+    dict(
+        slug="wordconnect", name="Word Connect",
+        purpose="Word Connect is a crossword puzzle where you swipe a letter wheel to fill a clean grid.",
+        local=[
+            "Swipe from one letter to another around the wheel to spell a word; a word the pips allow but the grid does "
+            "not need counts as a bonus word and still goes on your found list.",
+            "The app bundles 300 grids from 8×8 to 12×12 across Easy, Medium and Hard, plus a rotating daily puzzle. "
+            "Each board is a clean crossword: every placed word is a real word with a short definition, and every board "
+            "places one word that uses all the wheel letters.",
+            "The first hint on each puzzle is free and offline. Further hints come from the hint balance or an optional "
+            "rewarded video.",
+            "Letters and found words live on your phone; there is no dictionary download and no game account.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the shop. If you reinstall or switch phones, tap Restore Purchases there while signed in "
+             "with the same Apple Account. Optional reward videos remain available."),
+            ("What is a bonus word?",
+             "Any other word the wheel can spell that the grid does not place. Swiping one is never wrong and it is kept "
+             "on the board's found list, but it does not fill a cell."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking. In the EEA and UK, use Google's consent form to "
+             "choose whether to allow personalised ads. If you decline, you can still see non-personalised ads."),
+            ("Where is my progress?",
+             "On this phone only. There is no game account and no cloud sync."),
+            ("Can I play offline?",
+             "Yes. Every grid, its words, their definitions and the daily puzzle are in the app, so no connection is "
+             "needed. Only ads and the optional reward video need one."),
+        ],
+    ),
+    dict(
+        slug="purebackgammon", name="Pure Backgammon",
+        purpose="Pure Backgammon is a puzzle game where you find the best move in a set backgammon position.",
+        local=[
+            "300 positions across three themes: hit a blot, enter from the bar and build a prime, and bear off. Each one "
+            "is scored on its theme, so the app can show which move is best and why until you reach the target.",
+            "Standard rules: one die per step, a double is four steps, a bar checker enters first, two or more opponent "
+            "checkers block a point, and a play must use as many dice as it can.",
+            "A rotating daily challenge uses dice dealt from a published seed. The app shows the hash before the round "
+            "and the seed after it, so the dice can be checked with sha256 and cannot depend on your score.",
+            "Your solved counts and the daily streak are stored on your phone. There is no game account.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the shop. If you reinstall or switch phones, tap Restore Purchases there while signed in "
+             "with the same Apple Account. Optional reward videos remain available."),
+            ("How are the daily dice fair?",
+             "The app publishes a hash of the day's seed before the round and reveals the seed after it. Every die comes "
+             "from that seed alone, so anyone can recompute the whole day's dice with sha256 and confirm they did not "
+             "depend on a score."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking. In the EEA and UK, use Google's consent form to "
+             "choose whether to allow personalised ads. If you decline, you can still see non-personalised ads."),
+            ("Where is my progress?",
+             "On this phone only. There is no game account and no cloud sync."),
+            ("Can I play offline?",
+             "Yes. All 300 positions, the scoring rules and the daily dice are in the app. Only ads and the optional "
+             "reward video need a connection."),
+        ],
+    ),
 ]
 
 
