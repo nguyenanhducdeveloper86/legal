@@ -1107,6 +1107,65 @@ APPS = [
              "On this phone only. There is no account and no cloud sync."),
         ],
     ),
+    dict(
+        slug="pureyatzy", name="Pure Yatzy",
+        purpose="Pure Yatzy is a five-dice scorecard game where you choose which dice to hold and which category to score.",
+        local=[
+            "A classic Yatzy scorecard with 13 scoring boxes.",
+            "300 score-target challenges and 30 daily challenges.",
+            "A 35-point upper bonus when the Ones through Sixes boxes total at least 63.",
+            "Up to three rolls per turn, with fair dice rolls determined by the game's seed.",
+            "Your current scorecard and progress are saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Yatzy. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?",
+             "Your scorecard and progress are saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?",
+             "Yes. The score-target and daily challenges work offline. Buying or restoring Remove Ads requires an internet connection."),
+        ],
+    ),
+    dict(
+        slug="puredominoes", name="Pure Dominoes",
+        purpose="Pure Dominoes is a single-player domino game with Draw, Block and All Fives puzzles.",
+        local=[
+            "300 puzzles across Draw, Block and All Fives.",
+            "30 daily puzzles that work offline.",
+            "Domino tiles are 44 points high on the board and 72 points high in your hand.",
+            "Your progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video after a win when one is available."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Dominoes. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?",
+             "Your puzzle progress is saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?",
+             "Yes. Puzzles and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
 ]
 
 
