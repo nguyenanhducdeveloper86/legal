@@ -1166,6 +1166,276 @@ APPS = [
              "Yes. Puzzles and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
         ],
     ),
+    dict(
+        slug="pureeuchre", name="Pure Euchre",
+        purpose="Pure Euchre is a four-seat, 24-card Euchre game where you and a computer partner play against two computer opponents.",
+        local=[
+            "Full hands of 24-card Euchre: order up or name trump, the dealer's discard, going alone, and a game to 10 points.",
+            "A computer partner that does not waste trump on a trick you are already winning.",
+            "300 practice drills and an offline daily deal whose commitment is shown before the hand and whose seed is revealed after it.",
+            "An unfinished game and your progress are saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video for a hint."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Euchre. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your unfinished game and progress are saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?", "Yes. Games, practice drills and the daily deal work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purefarkle", name="Pure Farkle",
+        purpose="Pure Farkle is a six-dice Farkle game where you race a computer opponent to 10,000 points.",
+        local=[
+            "Six-dice Farkle scoring with Hot Dice, a 500-point entry threshold and a 1,000-point penalty for three Farkles in a row.",
+            "A computer opponent that plays by the same rules.",
+            "300 bank-or-roll practice drills and daily dice computed on your device from the date.",
+            "Your progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video for a hint."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Farkle. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your progress is saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?", "Yes. Games, practice drills and the daily dice work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purehearts", name="Pure Hearts",
+        purpose="Pure Hearts is a four-player Hearts card game played against three computer players.",
+        local=[
+            "Standard Hearts: pass three cards, follow suit, hearts must be broken before they are led, and the game ends at 100 points.",
+            "Shoot the Moon: a player who takes every heart and the queen of spades adds 26 to each other player.",
+            "300 practice drills and an offline daily deal whose commitment is shown before the hand and whose seed is revealed after it.",
+            "Your progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video for a hint."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Hearts. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your progress is saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?", "Yes. Games, practice drills and the daily deal work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purekakuro", name="Pure Kakuro",
+        purpose="Pure Kakuro is a number-crossword puzzle game where each run of cells must add up to its clue without repeating a digit.",
+        local=[
+            "300 Kakuro puzzles: 100 easy, 100 medium and 100 hard.",
+            "A daily puzzle chosen on your device from the date.",
+            "Undo, Check and three free hints per puzzle.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video for a hint."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Kakuro. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?", "Yes. Puzzles and the daily puzzle work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="pureludo", name="Pure Ludo",
+        purpose="Pure Ludo is a classic Ludo board game played against one or three computer opponents, with fair dice and Ludo puzzles.",
+        local=[
+            "Matches against one or three computer opponents, with four pieces per colour.",
+            "Fair dice: the app shows a commitment before the first roll and reveals the seed after the game, so every roll can be checked.",
+            "300 puzzles (race to finish, capture and avoid capture) and a daily puzzle chosen on your device from the date.",
+            "Your progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video for a hint."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Ludo. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your progress is saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?", "Yes. Matches, puzzles and the daily puzzle work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purechesstactics", name="Pure Chess Tactics",
+        purpose="Pure Chess Tactics is a chess puzzle app with forced-mate tactics, each with exactly one winning first move.",
+        local=[
+            "300 puzzles: 100 mate-in-1, 100 mate-in-2 and 100 mate-in-3.",
+            "A daily puzzle chosen on your device from the date.",
+            "Tap or drag to move, with undo, reset and three free hints per puzzle.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video for a hint."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Chess Tactics. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. Puzzles and the daily puzzle work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purefleetgrid", name="Pure Fleet Grid",
+        purpose="Pure Fleet Grid is a logic puzzle game where you locate a hidden fleet of five ships on a 10x10 grid.",
+        local=[
+            "150 build puzzles: place the fleet from the row totals, column totals and a few clue squares.",
+            "150 best-shot puzzles: pick the square most likely to hold a ship from a record of hits and misses.",
+            "A daily puzzle chosen on your device from the date, with Undo, Check and free hints.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video for a hint."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Fleet Grid. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?", "Yes. Puzzles and the daily puzzle work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purereversi", name="Pure Reversi",
+        purpose="Pure Reversi is an 8x8 disc-flipping board game played against the computer, with endgame drills.",
+        local=[
+            "Games against the computer at Easy, Medium or Hard, all free.",
+            "300 offline endgame drills: find the one best move, or predict the final score under perfect play.",
+            "A daily puzzle chosen on your device from the date.",
+            "Your progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video for a hint."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Reversi. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your progress is saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?", "Yes. Games, drills and the daily puzzle work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purespades", name="Pure Spades",
+        purpose="Pure Spades is a partnership Spades card game where you and a computer partner play against two computer opponents.",
+        local=[
+            "Classic partnership Spades with Nil bids, bags and a 100-point penalty for every 10 bags, in a match to 300.",
+            "A computer partner that never over-trumps a trick you are already winning and covers you when you bid Nil.",
+            "300 practice drills and a fair daily deal whose commitment is shown first and whose seed is revealed after.",
+            "Your progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video for a hint."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Spades. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your progress is saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?", "Yes. Matches, practice drills and the daily deal work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="pureginrummy", name="Pure Gin Rummy",
+        purpose="Pure Gin Rummy is a two-player Gin Rummy card game played against a computer opponent, with discard drills.",
+        local=[
+            "Hands against a computer opponent at Easy, Medium or Hard, all free.",
+            "300 offline discard drills that show how each choice changes your deadwood.",
+            "Daily deals from January 1, 2027, with a commitment shown before the hand and the seed revealed when you finish.",
+            "Your progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video for a hint."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Gin Rummy. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your progress is saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?", "Yes. Hands, drills and daily deals work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
 ]
 
 
