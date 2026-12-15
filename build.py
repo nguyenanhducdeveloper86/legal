@@ -1302,6 +1302,41 @@ APPS = [
         ],
     ),
     dict(
+        slug="purecheckers", name="Pure Checkers",
+        purpose="Pure Checkers is American checkers (English draughts), played as tactical puzzles, a daily board or a full game against the computer.",
+        local=[
+            "300 puzzles: 100 easy, 100 medium and 100 hard. Each is solved by playing the one best line from the position shown.",
+            "Daily boards from January 1, 2027, chosen on your device from the date, with a commitment hash shown while you play and the seed revealed on the result screen.",
+            "Forced Jump ON or OFF on the board before the first move, and on the 30 comparison puzzles that ship a best move for both rulesets.",
+            "Undo, Restart and Hint on the board, and games against four free computer levels.",
+            "The app saves which puzzles you have solved, any full-move hints you earned and whether the tracking prompt was already answered on your phone.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app's Shop. If you reinstall or switch phones, tap Restore purchases in the Shop while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video for a full-move hint."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Checkers. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?",
+             "Your solved puzzles and earned hints are saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?",
+             "Yes. Puzzles, daily boards and games against the computer work offline. Ads and buying or restoring Remove Ads "
+             "require an internet connection."),
+            ("Why can I not change Forced Jump?",
+             "The ruleset changes which moves are legal, so the toggle is only available before your first move. "
+             "Puzzles that ship a single optimal line keep their own setting; the 30 comparison puzzles ship a best move for "
+             "both settings, so there the toggle stays available."),
+        ],
+    ),
+    dict(
         slug="purechesstactics", name="Pure Chess Tactics",
         purpose="Pure Chess Tactics is a chess puzzle app with forced-mate tactics, each with exactly one winning first move.",
         local=[
