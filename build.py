@@ -918,31 +918,36 @@ APPS = [
         ],
     ),
     dict(
-        slug="wordsearch", name="Word Search",
-        purpose="Word Search lets you find hidden words by tracing them across, up, down or diagonally in themed letter grids.",
+        slug="wordsearch", name="Word Search: Pure Calm Grid",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Word Search: Pure Calm Grid lets you find hidden words by tracing them across, up, down or diagonally in themed letter grids.",
         local=[
-            "300 themed grids from 8×8 to 12×12 in Easy, Medium and Hard, plus a rotating daily puzzle from the app bundle.",
+            "300 themed grids from 8×8 to 12×12 in Easy, Medium and Hard, plus 30 offline daily puzzles from the app bundle.",
             "Drag along a word from either end to mark it found.",
             "The word list stays visible, and the free hint highlights the next word in the list and its starting letter.",
-            "The game saves how many puzzles you complete at each difficulty on the phone.",
+            "The game saves how many puzzles you complete at each difficulty on your device.",
         ],
         free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
         prices=dict(removeads="$3.99"),
         subs=False,
-        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
         disclaimer=None,
         export=False,
         faq=[
             ("How do I remove the ads?",
-             "Buy Remove Ads in the shop. If you reinstall or switch phones, tap Restore Purchases in the shop while "
-             "signed in with the same Apple Account. Optional reward videos remain available."),
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
             ("What does a hint show?",
-             "The free hint highlights a word in the list and its starting letter. An optional reward video can show its full path."),
+             "The free hint highlights a word in the list and its starting letter."),
             ("Can I turn off ad tracking?",
-             "Yes. Open iOS Settings → Privacy & Security → Tracking. In the EEA and UK, use Google's consent form to "
-             "choose whether to allow personalised ads. If you decline, you can still see non-personalised ads."),
-            ("Where is my progress?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Word Search: Pure Calm Grid. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?",
              "On this phone only. There is no game account and no cloud sync."),
+            ("Can I play offline?",
+             "Yes. All 300 grids and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
         ],
     ),
     dict(
@@ -1552,6 +1557,644 @@ APPS = [
             ("Can I play offline?", "Yes. All 300 grids and daily grids work offline. Ads and buying or restoring Remove Ads require an internet connection."),
         ],
     ),
+    dict(
+        slug="purecribbage", name="Pure Cribbage",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Cribbage is an offline two-player Cribbage card game and discard tactics trainer with verifiable fair deals.",
+        local=[
+            "Standard 52-card Cribbage deals with SHA-256 commit-reveal before play so the deck and cut card are locked in advance.",
+            "300 verified discard puzzles across three tiers (100 Easy, 100 Medium and 100 Hard), evaluated across all 46 possible cut cards.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Cribbage. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your progress is saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 discard puzzles, fair deals and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purecanasta", name="Pure Canasta",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Canasta is an offline four-player partnership Canasta card game and tactical meld trainer with verifiable fair deals.",
+        local=[
+            "Standard 108-card deck (two 52-card decks plus four jokers) with SHA-256 commit-reveal fair deals before each hand.",
+            "Classic partnership Canasta rules: team initial meld minimums (15, 50, 90 and 120), Red 3 bonuses, natural and mixed Canastas, and frozen discard piles.",
+            "300 tactical meld puzzles (100 Easy, 100 Medium and 100 Hard) plus 30 offline daily puzzles starting December 18, 2026 (UTC).",
+            "Your progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Canasta. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your progress is saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 tactical puzzles, hands and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purefourinarow", name="Pure Four-in-a-Row",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Four-in-a-Row is an offline gravity strategy puzzle where you drop discs into a 7×6 grid to line up four in a row.",
+        local=[
+            "300 verified forced-win puzzles across three tiers: 100 Easy (win in 2), 100 Medium (win in 3) and 100 Hard (win in 4).",
+            "Classic 7-column, 6-row vertical gravity rules where every puzzle has one unique winning column.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Four-in-a-Row. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 puzzles and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purepinochle", name="Pure Pinochle",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Pinochle is an offline partnership Pinochle card game and meld tactics app played with a 48-card double deck.",
+        local=[
+            "Standard 48-card Pinochle deck (two copies of 9 through Ace in all four suits) with SHA-256 commit-reveal fair deals.",
+            "Exact three-class meld scoring without double-counting cards in the same class, plus partner 3-card passing drills.",
+            "300 verified puzzles (100 Easy, 100 Medium and 100 Hard) and 30 offline daily puzzles starting December 18, 2026 (UTC).",
+            "Your progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Pinochle. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your progress is saved on your device. The game has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 puzzles, deals and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purenumbersums", name="Pure Number Sums",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Number Sums is an offline logic puzzle where you keep or erase digits on a grid so every row, column and colored region matches its target sum.",
+        local=[
+            "300 uniquely solvable boards across three tiers: 100 Easy (5×5 grids, 5 regions), 100 Medium (6×6 grids, 6 regions) and 100 Hard (7×7 grids, 7 regions).",
+            "Every grid is verified to have exactly one valid solution solvable by logic without guessing.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Number Sums. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 grids and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="puredotsandboxes", name="Pure Dots & Boxes",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Dots & Boxes is an offline strategy puzzle app focused on chain control and double-cross endgames in classic Dots & Boxes.",
+        local=[
+            "300 exact endgame puzzles across three tiers: 100 Easy (3×3 grids), 100 Medium (3×3 double-cross tactics) and 100 Hard (4×3 multi-chain endgames).",
+            "Every puzzle is solved to the end of the game and verified to have one unique winning edge.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Dots & Boxes. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 puzzles and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purespidersolitaire", name="Pure Spider Solitaire",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Spider Solitaire is an offline two-deck Spider Solitaire card game where you build descending suited sequences from King to Ace.",
+        local=[
+            "300 winnable-verified deals split evenly across 1-suit (100), 2-suit (100) and 4-suit (100) modes, all free and offline.",
+            "Classic 104-card rules with 10 tableau columns, 5 ten-card stock deals and automatic clearing of completed King-to-Ace suited runs.",
+            "30 offline daily deals starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your game progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Spider Solitaire. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your game progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 winnable deals and daily deals work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="pureoneline", name="Pure One-Line Stroke",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure One-Line Stroke is an offline Eulerian path puzzle where you trace every edge of a connected graph in one continuous stroke without repeating an edge.",
+        local=[
+            "300 verified graph puzzles across three tiers: 100 Easy (5–7 nodes with standard edges), 100 Medium (7–9 nodes adding one-way edges) and 100 Hard (8–11 nodes with one-way and double-pass edges).",
+            "Well-spaced node layouts verified for exact single-stroke completion.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure One-Line Stroke. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 graph puzzles and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="pureminicrossword", name="Pure Mini Crossword",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Mini Crossword is an offline 5×5 daily crossword puzzle app with clean English clues and interlocking Across and Down words.",
+        local=[
+            "300 verified 5×5 crossword grids across three tiers: 100 Easy (4–6 black squares), 100 Medium (2–4 black squares) and 100 Hard (0–2 black squares with dense 5-letter crossings).",
+            "Common 3-to-5-letter English words with standard crossword numbering and no repeated words inside a grid.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Mini Crossword. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 mini crosswords and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purepipeloop", name="Pure Pipe Loop",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Pipe Loop is an offline tile-rotation puzzle where you rotate pipe segments on a grid until every endpoint connects into a single leak-free circuit.",
+        local=[
+            "300 uniquely solvable boards across three tiers: 100 Easy (4×4 grids), 100 Medium (5×5 grids) and 100 Hard (6×6 grids).",
+            "Every board is verified by an exact solver to have one unique connected solution with zero open ends.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Pipe Loop. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 puzzles and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purecrossmath", name="Pure Crossmath",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Crossmath is an offline arithmetic grid puzzle where you place number tiles into intersecting addition, subtraction, multiplication and division equations.",
+        local=[
+            "300 uniquely solvable boards across three tiers: 100 Easy (4 equations with + and −), 100 Medium (6 equations adding ×) and 100 Hard (8 equations with +, −, × and exact integer ÷).",
+            "Every board is verified by an exact solver to have one valid tile placement with whole-number arithmetic.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Crossmath. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 boards and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="puremancala", name="Pure Mancala",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Mancala is an offline Kalah 6-6 Mancala stone-sowing board game and exact endgame puzzle app on a 12-pit, 2-store board.",
+        local=[
+            "Classic 48-stone Kalah rules with extra turns on store landings and opposite-pit captures.",
+            "300 verified endgame puzzles across three tiers (100 Easy, 100 Medium and 100 Hard), solved to the finish with one unique winning pit.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Mancala. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 endgame puzzles and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purecodebreaker", name="Pure Codebreaker",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Codebreaker is an offline color-code deduction puzzle where you identify a hidden sequence of pegs from exact-position and color-only feedback clues.",
+        local=[
+            "300 uniquely deducible puzzles across three tiers: 100 Easy (4 pegs, 6 colors, no repeats), 100 Medium (4 pegs, 6 colors, with repeats) and 100 Hard (5 pegs, 8 colors, with repeats).",
+            "Every puzzle's feedback rows narrow the hidden sequence down to exactly one valid code.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Codebreaker. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 puzzles and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purehexclear", name="Pure Hex Clear",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Hex Clear is an offline directional hexagon tile-clearing puzzle where you tap unblocked tiles in order to clear the entire board.",
+        local=[
+            "300 deadlock-free hexagonal boards across three tiers: 100 Easy (12–17 tiles), 100 Medium (19–27 tiles) and 100 Hard (28–37 tiles with tight openings).",
+            "Every board is verified to be cycle-free and completely clearable with clean, easy-to-tap hex cells.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Hex Clear. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 hex boards and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="pureshikaku", name="Pure Shikaku",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Shikaku is an offline rectangle-partition logic puzzle where you divide a grid into non-overlapping rectangles matching each clue's area.",
+        local=[
+            "300 uniquely solvable boards across three tiers: 100 Easy (5×5 grids), 100 Medium (7×7 grids) and 100 Hard (9×9 grids).",
+            "Every board is verified by an exact-cover solver to have one unique valid rectangle partition.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Shikaku. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 boards and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purepolyominofit", name="Pure Polyomino Fit",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Polyomino Fit is an offline shape-covering puzzle where you arrange a fixed set of polyomino pieces to fill a target board with no gaps or overlaps.",
+        local=[
+            "300 exact-cover puzzles across three tiers: 100 Easy (4–5 pieces, 14–20 cells), 100 Medium (6–7 pieces, 25–33 cells) and 100 Hard (8–9 pieces including pentominoes, 36–45 cells).",
+            "Fixed-orientation pieces built for quick one-finger placement, with every puzzle verified to have one unique solution.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Polyomino Fit. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 puzzles and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purecalcudoku", name="Pure Calcudoku",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Calcudoku is an offline math-cage logic puzzle where you fill an N×N grid with digits 1 through N without row or column repeats while satisfying every arithmetic cage.",
+        local=[
+            "300 uniquely solvable boards across three tiers: 100 Easy (4×4 grids with + and −), 100 Medium (5×5 grids adding ×) and 100 Hard (6×6 grids using +, −, × and ÷).",
+            "Every board is verified by an exact solver to have one unique solution.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Calcudoku. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 puzzles and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purerollpath", name="Pure Roll Path",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Roll Path is an offline 4×4 sliding-track puzzle where you slide track tiles into an open slot to connect a continuous rolling path from start to goal.",
+        local=[
+            "300 verified 4×4 sliding-track boards across three tiers: 100 Easy (3–5 optimal slides), 100 Medium (6–8 optimal slides) and 100 Hard (9–12 optimal slides).",
+            "Every puzzle's par move count is proven shortest by exact breadth-first search.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Roll Path. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 puzzles and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purefutoshiki", name="Pure Futoshiki",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Futoshiki is an offline inequality grid puzzle where you fill an N×N board with digits 1 through N without row or column repeats while obeying every inequality sign.",
+        local=[
+            "300 uniquely solvable boards across three tiers: 100 Easy (4×4 grids), 100 Medium (5×5 grids) and 100 Hard (6×6 grids with multi-step inequality chains).",
+            "Every board is verified by an exact solver to have one unique solution with clean, minimal clues.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Futoshiki. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 boards and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purewordtiles", name="Pure Word Tiles",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Word Tiles is an offline letter-tile crossword board puzzle where you play scored letter tiles from a 7-tile rack onto a 15×15 bonus grid.",
+        local=[
+            "Classic 15×15 tile board with double-letter, triple-letter, double-word and triple-word bonus squares plus a +50 bonus for using all seven tiles.",
+            "300 verified best-play puzzles (100 Easy, 100 Medium and 100 Hard) using a clean offline English word list where every board has one unique top-scoring move.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Word Tiles. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 puzzles, the English dictionary and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="purewordladder", name="Pure Word Ladder",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Word Ladder is an offline word-morph puzzle where you turn a starting English word into a target word by changing one letter per step in the fewest possible moves.",
+        local=[
+            "300 verified shortest-path word ladders across three tiers: 100 Easy (3-letter words, 3–4 steps), 100 Medium (4-letter words, 4–5 steps) and 100 Hard (5-letter words, 5–7 steps).",
+            "Built on a clean offline dictionary of common English words with mathematically proven shortest step counts.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Word Ladder. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 word ladders and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="puretentsandtrees", name="Pure Tents & Trees",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose="Pure Tents & Trees is an offline logic grid puzzle where you place one tent beside each tree to match row and column counts while keeping tents separated on all eight sides.",
+        local=[
+            "300 uniquely solvable boards across three tiers: 100 Easy (6×6 grids), 100 Medium (8×8 grids) and 100 Hard (10×10 grids).",
+            "Every grid is verified for exact one-to-one tree-to-tent pairing and no adjacent tents, orthogonally or diagonally.",
+            "30 offline daily puzzles starting December 18, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Tents & Trees. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 grids and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
 ]
 
 
@@ -1687,7 +2330,9 @@ def privacy(app: dict) -> str:
         body.append(
             "<p>Payment for any purchase is handled entirely by Apple through your Apple Account. We never see your card, "
             "your billing address or your Apple Account credentials. Apple tells the app whether an entitlement is active; "
-            "the receipt stays on your device and, for a subscription, with Apple. Apple's handling of your data is "
+            "the receipt stays on your device"
+            + (" and, for a subscription, with Apple. " if app.get("subs", True) else ". ")
+            + "Apple's handling of your data is "
             f'described at <a href="{APPLE_PRIVACY}">{APPLE_PRIVACY}</a>.</p>'
         )
 
@@ -1779,7 +2424,7 @@ def purchase_terms(app: dict) -> list[str]:
     rows = [
         "<h2>What you can buy</h2>",
         f"<p>{app['free']}</p>",
-        "<p>There is no subscription in this app: nothing renews and there is nothing to cancel. Each purchase below is "
+        "<p>Every purchase in this app is a one-time payment: nothing renews and there is nothing to cancel. Each purchase below is "
         "charged once to your Apple Account, at the price your App Store storefront shows before you confirm.</p>",
         "<table>\n<thead><tr><th>Purchase</th><th>What it is</th><th>Price</th></tr></thead>\n<tbody>",
     ]
@@ -1806,8 +2451,9 @@ def purchase_terms(app: dict) -> list[str]:
 
 def terms(app: dict) -> str:
     name, mail = app["name"], app.get("email", EMAIL)
+    updated = app.get("updated", UPDATED)
     body = [nav(app), f"<h1>{name} Terms of Use</h1>",
-            f'<p style="opacity:.6">Last updated {UPDATED}. These terms cover {name} for iPhone and every purchase made '
+            f'<p style="opacity:.6">Last updated {updated}. These terms cover {name} for iPhone and every purchase made '
             "inside it.</p>",
             "<h2>Licence</h2>",
             f'<p>{name} is licensed, not sold, to you for use on Apple devices you own or control, under Apple\'s standard '
@@ -1819,10 +2465,10 @@ def terms(app: dict) -> str:
             "<p>Tap <em>Restore Purchases</em> on the purchase screen, signed in with the same Apple Account that bought "
             "it. Purchases cannot be transferred between Apple Accounts. "
             + ("If a restore does not bring Pro back, write to "
-               f'<a href="mailto:{EMAIL}">{EMAIL}</a> with the product name and the date of purchase.</p>'
+               f'<a href="mailto:{mail}">{mail}</a> with the product name and the date of purchase.</p>'
                if app.get("subs", True) else
                "If a restore does not bring a purchase back, write to "
-               f'<a href="mailto:{EMAIL}">{EMAIL}</a> with the product name and the date of purchase.</p>'),
+               f'<a href="mailto:{mail}">{mail}</a> with the product name and the date of purchase.</p>'),
             "<h2>Refunds</h2>",
             "<p>Refunds are handled by Apple, not by us — we cannot see or reverse a charge. Request one at "
             f'<a href="{REPORT_PROBLEM}">{REPORT_PROBLEM}</a>. '
@@ -1855,7 +2501,7 @@ def terms(app: dict) -> str:
            "A change to what a purchase includes applies from your next purchase, not to something you have already "
            "bought.</p>")
     )
-    return head(f"{name} Terms of Use") + "\n".join(body) + "\n" + tail()
+    return head(f"{name} Terms of Use") + "\n".join(body) + "\n" + tail(app)
 
 
 def support(app: dict) -> str:
