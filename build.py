@@ -1471,6 +1471,87 @@ APPS = [
             ("Can I play offline?", "Yes. Hands, drills and daily deals work offline. Ads and buying or restoring Remove Ads require an internet connection."),
         ],
     ),
+    dict(
+        slug="purexiangqi", name="Pure Xiangqi",
+        purpose="Pure Xiangqi is an offline Xiangqi (Chinese chess) checkmate puzzle app where every position has a single verified winning first move.",
+        local=[
+            "300 checkmate puzzles on a 10×9 board: 100 mate-in-1, 100 mate-in-2 and 100 mate-in-3.",
+            "30 daily puzzles starting December 15, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Full Xiangqi rules: palace-bound generals and advisors, river-bound elephants, blocked horse legs, cannon screens, river-crossing soldiers and no facing generals.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video for a hint."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Xiangqi. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 puzzles and the daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="puregotactics", name="Pure Go Tactics",
+        purpose="Pure Go Tactics is an offline Go tsumego puzzle app on 7×7 to 9×9 boards where every position has one verified winning first move.",
+        local=[
+            "300 tsumego puzzles across three tiers: 100 easy (7×7, 1–2 moves), 100 medium (7×7–8×8, 3–4 moves) and 100 hard (9×9, 5–6 moves).",
+            "Covers capture, atari, ladder, snapback and net tactics with liberties and simple ko rules.",
+            "30 daily puzzles starting December 15, 2026 (UTC), chosen deterministically on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video for a hint."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Pure Go Tactics. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 puzzles and the daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="starbattlequeens", name="Star Battle Queens",
+        purpose="Star Battle Queens is an offline logic grid puzzle where you place crowns by row, column and region with no two crowns touching.",
+        local=[
+            "300 logic-verified grids across five difficulty tiers (60 per tier), from 7×7 to 10×10, with 1-crown and 2-crown puzzles.",
+            "Every grid has a unique solution solvable by pure logic: one or two crowns per row, column and colored region, never adjacent orthogonally or diagonally.",
+            "Daily grids derived offline on your device from the date.",
+            "Your puzzle progress is saved on your device.",
+        ],
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the app. If you reinstall or switch phones, tap Restore Purchases in the app while "
+             "signed in with the same Apple Account. You can still choose to watch a rewarded video for a hint."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Star Battle Queens. "
+             "In the EEA and UK, Google's consent form lets you decline personalized ads. "
+             "You can still see ads without personalization."),
+            ("Where is my progress saved?", "Your puzzle progress is saved on your device. The app has no account or cloud sync."),
+            ("Can I play offline?", "Yes. All 300 grids and daily grids work offline. Ads and buying or restoring Remove Ads require an internet connection."),
+        ],
+    ),
 ]
 
 
