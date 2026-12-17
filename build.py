@@ -16,14 +16,14 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-EMAIL = "nguyenanhducdeveloper@gmail.com"
+EMAIL = "support@xcape.build"
 EULA = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
 APPLE_PRIVACY = "https://www.apple.com/legal/privacy/"
 REPORT_PROBLEM = "https://reportaproblem.apple.com"
 GOOGLE_PARTNER = "https://policies.google.com/technologies/partner-sites"
 FIREBASE_PRIVACY = "https://firebase.google.com/support/privacy"
 REVENUECAT_PRIVACY = "https://www.revenuecat.com/privacy"
-UPDATED = "19 November 2026"
+UPDATED = "18 December 2026"
 # (folder, nav label) in the order every app page shows them.
 PAGE_LABELS = (("privacy", "Privacy"), ("terms", "Terms"), ("support", "Support"))
 ALL_PAGES = tuple(page for page, _ in PAGE_LABELS)
@@ -284,8 +284,9 @@ APPS = [
             "Cleared levels and preferences stay on the phone.",
             "No timer and no accounts.",
         ],
-        free="The game is free with ads. Pro removes all ad formats; it does not add boards, and nothing else is promised.",
-        prices=dict(weekly="$0.99", monthly="$1.99", yearly="$9.99", lifetime="$14.99"),
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials; it does not add boards, and nothing else is promised.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
         # project.yml declares FirebaseAnalytics/FirebaseCrashlytics in a second
         # "dependencies:" key, which YAML drops, and packages: lists only
         # google-mobile-ads — CalmTiles.xcodeproj has no Firebase reference, so
@@ -337,8 +338,9 @@ APPS = [
             "Unlimited undo with no counter, and hints that name and highlight one legal move without playing it for you.",
             "No timer, no gambling, no chips, and no account.",
         ],
-        free="The game is free with ads. Pro removes all ad formats; undo and hints are free and stay free.",
-        prices=dict(weekly="$0.99", monthly="$1.99", yearly="$9.99", lifetime="$14.99"),
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials; undo and hints are free and stay free.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
         analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
         disclaimer=None,
         faq=[
@@ -362,8 +364,9 @@ APPS = [
             "Pencil marks and unlimited undo, on the phone only. A clock counts up if you want it; nothing expires and "
             "nothing fails you when it runs long.",
         ],
-        free="The game is free with ads. Pro removes all ad formats; hints, levels and undo are free and stay free.",
-        prices=dict(weekly="$0.99", monthly="$1.99", yearly="$9.99", lifetime="$14.99"),
+        free="The game is free with ads. A one-time Remove Ads purchase ($3.99 in the US) stops banners and interstitials; hints, levels and undo are free and stay free.",
+        prices=dict(removeads="$3.99"),
+        subs=False,
         analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
         disclaimer=None,
         faq=[
@@ -471,7 +474,7 @@ APPS = [
             "Coins for finishing a level for the first time, spent on hints, undos and two extra noodle colours. No timer.",
         ],
         free="The game is free with ads. Every level, the hint and unlimited undo are free. The shop sells Remove Ads, a "
-             "one-time Starter Pack (500 coins and 5 hints) and three coin packs; nothing in it is a subscription, and "
+             "one-time Starter Pack (500 coins and 5 hints) and three coin packs; every purchase is a one-time payment, and "
              "nothing expires.",
         subs=False,
         prices=dict(removeads="$3.99", starter="$2.99", coins_small="$1.99", coins_medium="$4.99", coins_large="$9.99"),
@@ -558,8 +561,8 @@ APPS = [
              "Every level is solved by the app's own solver before the light is drawn, so a solvable answer always "
              "exists. Check the wall numbers first — a hidden number still applies — and tap Hint for one bulb that "
              "belongs. Send the level number if a board still looks impossible; we treat it as a bug."),
-            ("Do I need a subscription?",
-             "No. There is no subscription in this app. Every purchase is charged once, and the free game plays every "
+            ("Are any purchases recurring?",
+             "No. Every purchase in this app is charged once, nothing renews, and the free game plays every "
              "level in the trail."),
             ("Can I turn off ad tracking?",
              "Yes. iOS Settings → Privacy & Security → Tracking. In the EEA and UK, Google's consent form appears before "
@@ -598,8 +601,8 @@ APPS = [
             ("The jam looks impossible.",
              "Every jam is solved by the app's own solver before it is drawn, so a route always exists. Tap Hint for the "
              "next move of a proven one. If a level still looks stuck, send the level number; we treat it as a bug."),
-            ("Do I need a subscription?",
-             "No. There is no subscription in this app. Every purchase is charged once, and the free game plays every "
+            ("Are any purchases recurring?",
+             "No. Every purchase in this app is charged once, nothing renews, and the free game plays every "
              "level in the trail."),
             ("Can I turn off ad tracking?",
              "Yes. iOS Settings → Privacy & Security → Tracking. In the EEA and UK, Google's consent form appears before "
@@ -642,8 +645,8 @@ APPS = [
              "Undo steps back one push, and a hint shows the next push of the route the app proved before it drew the "
              "room. Nothing in this game needs a purchase to be cleared; if a level still looks stuck, send the level "
              "number and we treat it as a bug."),
-            ("Do I need a subscription?",
-             "No. There is no subscription in this app. Every purchase is charged once, and the free game plays every "
+            ("Are any purchases recurring?",
+             "No. Every purchase in this app is charged once, nothing renews, and the free game plays every "
              "level in the trail."),
             ("Can I turn off ad tracking?",
              "Yes. iOS Settings → Privacy & Security → Tracking. In the EEA and UK, Google's consent form appears before "
@@ -688,8 +691,8 @@ APPS = [
              "You never have to guess: mark the cells you have proven empty with X notes and re-read the clues — a row or "
              "column with one long run plus an X or two usually collapses. A hint fills a single cell your own notes "
              "already prove, so it never reveals the picture for you."),
-            ("Do I need a subscription?",
-             "No. There is no subscription in this app. Every purchase is charged once, and the free game plays every "
+            ("Are any purchases recurring?",
+             "No. Every purchase in this app is charged once, nothing renews, and the free game plays every "
              "level in the trail."),
             ("Can I turn off ad tracking?",
              "Yes. iOS Settings → Privacy & Security → Tracking. In the EEA and UK, Google's consent form appears before "
@@ -717,9 +720,10 @@ APPS = [
             "hints, three undos and the two extra Chomper skins.",
             "Progress, coins, skins and settings stay in this app's own storage on the phone, with no account and no sync.",
         ],
-        free=("The game is free with ads. Remove Ads is one payment that stops banner and interstitial ads; the Starter "
-              "Pack adds 500 coins and 5 hints; the three coin packs are optional. No purchase unlocks a level."),
-        prices=dict(removeads="$3.99", starter="$2.99",
+        free=("The game is free with ads. Remove Ads ($3.99) is a one-time payment that stops banner and interstitial ads; "
+              "Unlock All Levels ($4.99) is a one-time payment that opens every level; the Starter Pack adds 500 coins and "
+              "5 hints; and the three coin packs are optional."),
+        prices=dict(removeads="$3.99", unlock="$4.99", starter="$2.99",
                     coins_small="$1.99", coins_medium="$4.99", coins_large="$9.99"),
         subs=False,
         analytics=False, crash=False, ads=True, tracking=True, rewarded=True,
@@ -732,8 +736,8 @@ APPS = [
              "It does not: a cage merge is kept only if the counting solver still finds exactly one solution, and the "
              "test suite replays generated levels to a win. If a grid genuinely has a second answer, send the level "
              "number — we treat it as a bug."),
-            ("Do I need a subscription?",
-             "No. There is no subscription in this app. Remove Ads, the Starter Pack and the coin packs are charged once."),
+            ("Are any purchases recurring?",
+             "No. Remove Ads, Unlock All Levels, the Starter Pack and the coin packs are all one-time purchases, and nothing renews."),
             ("Can I turn off ad tracking?",
              "Yes. iOS Settings → Privacy & Security → Tracking. In the EEA and UK, Google's consent form appears before "
              "ads are requested the first time, and declining still leaves non-personalised ads."),
@@ -781,8 +785,8 @@ APPS = [
             ("I ran out of pours.",
              "The budget is the shortest solution the solver proved plus a margin. Restarting is free, and five more pours "
              "can be added for coins."),
-            ("Do I need a subscription?",
-             "No. There is no subscription in this app. Remove Ads, the Starter Pack and the coin packs are charged once."),
+            ("Are any purchases recurring?",
+             "No. Remove Ads, the Starter Pack and the coin packs are all one-time purchases, and nothing renews."),
             ("Can I turn off ad tracking?",
              "Yes. iOS Settings → Privacy & Security → Tracking. In the EEA and UK, Google's consent form appears before "
              "ads are requested the first time, and declining still leaves non-personalised ads."),
@@ -2195,6 +2199,57 @@ APPS = [
             ("Can I play offline?", "Yes. All 300 grids and daily puzzles work offline. Ads and buying or restoring Remove Ads require an internet connection."),
         ],
     ),
+    dict(
+        slug="onehandkeys", name="OneHand Keys",
+        updated="18 December 2026",
+        purpose=(
+            "OneHand Keys is a 100% offline one-handed iOS keyboard for Vietnamese Telex and clean English typing, "
+            "with no Full Access required and no keystroke collection."
+        ),
+        local=[
+            "Responsive one-handed layout that docks to the left or right edge on portrait iPhones with a side rail "
+            "for one-tap side switching or full-width expansion, and half-screen docking on wide displays.",
+            "Built-in Vietnamese Telex diacritics engine in VI mode and unmodified English typing in EN mode.",
+            "Shift, Caps Lock, a 123 numbers and symbols pad, and a globe key for switching keyboards.",
+            "Companion app with a setup guide, live layout preview, and an offline typing scratchpad.",
+            "Runs entirely on your device with RequestsOpenAccess set to false — the keyboard extension has no "
+            "network access and never logs, stores, shares, or uploads anything you type.",
+        ],
+        upfront_price="$2.99",
+        purchases=False,
+        subs=False,
+        export=False,
+        analytics=False, crash=False, ads=False, tracking=False,
+        lines=[
+            "<p><strong>No Full Access (<code>RequestsOpenAccess = false</code>).</strong> OneHand Keys does not "
+            "request or use Full Access in iOS Settings. iOS isolates keyboard extensions without Full Access so "
+            "the keyboard cannot access the network, cannot send data outside its sandbox, and cannot transmit "
+            "keystrokes anywhere. Nothing you type is ever logged, recorded, shared, or uploaded.</p>",
+            "<p><strong>100% offline, zero tracking, zero ads.</strong> OneHand Keys has no backend server, no "
+            "analytics SDK, no crash reporting SDK, no advertising SDK, and no in-app purchases.</p>",
+        ],
+        disclaimer=None,
+        faq=[
+            ("How do I enable OneHand Keys?",
+             "Open iOS Settings → General → Keyboard → Keyboards → Add New Keyboard… and choose OneHand Keys. "
+             "You do not need to enable Allow Full Access — the keyboard works completely offline without it. "
+             "Tap the globe key in any app to switch to OneHand Keys."),
+            ("Does OneHand Keys require Full Access or collect what I type?",
+             "No. RequestsOpenAccess is false in the keyboard extension, so iOS never grants it network access. "
+             "OneHand Keys cannot and does not log, store, or transmit your keystrokes."),
+            ("How do I switch between Vietnamese Telex and English?",
+             "Tap the VI / EN key on the bottom row of the keyboard. VI mode applies Vietnamese Telex diacritics; "
+             "EN mode types plain English without Telex changes."),
+            ("How do I switch between left-handed, right-handed, and full width?",
+             "Tap the side-rail arrows on the keyboard to dock it to the left or right edge, or expand to full width."),
+            ("Are there any recurring fees or in-app purchases?",
+             "No. OneHand Keys is a single one-time upfront App Store purchase ($2.99 US). There are no in-app "
+             "purchases, no ads, and no recurring charges."),
+            ("Can I redownload OneHand Keys on another iPhone?",
+             "Yes. Sign in to the App Store with the same Apple Account you used to buy it and download it again "
+             "at no extra charge."),
+        ],
+    ),
 ]
 
 
@@ -2263,6 +2318,11 @@ def privacy(app: dict) -> str:
         collect.append(
             "Purchases are verified by the App Store. We receive sales and proceeds reports from Apple in aggregate; we do "
             "not receive your name, address or payment details."
+        )
+    elif app.get("upfront_price"):
+        collect.append(
+            "No in-app purchases and no ads. The one-time upfront App Store purchase is processed by Apple; we receive "
+            "aggregate sales reports only and never see your name, address or payment details."
         )
     collect.append("We do not sell your personal information, and we do not share it with data brokers.")
 
@@ -2388,7 +2448,19 @@ def privacy(app: dict) -> str:
 
 
 def purchase_terms(app: dict) -> list[str]:
-    """Describe subscription plans or the game's one-time purchases."""
+    """Describe upfront pricing, subscription plans or the game's one-time purchases."""
+    if app.get("upfront_price"):
+        upfront = app["upfront_price"]
+        return [
+            "<h2>Price and billing</h2>",
+            f"<p>{app['name']} is a single one-time upfront purchase on the App Store ({upfront} in the US; "
+            "your local App Store storefront shows the exact price in your local currency before you confirm). "
+            "There are no in-app purchases, no ads, and no recurring charges — nothing renews and there is "
+            "nothing to cancel.</p>",
+            "<table>\n<thead><tr><th>Purchase</th><th>What it is</th><th>Price</th></tr></thead>\n<tbody>",
+            f"<tr><td>{app['name']} (App Store)</td><td>One-time upfront purchase, permanent. Includes the complete app and keyboard extension.</td><td>{upfront}</td></tr>",
+            "</tbody></table>",
+        ]
     p = app["prices"]
     if app.get("subs", True):
         return [
@@ -2435,8 +2507,14 @@ def purchase_terms(app: dict) -> list[str]:
             "</tbody></table>",
         ]
         return rows
+    rows.append(
+        f"<tr><td>Remove Ads</td><td>One payment, permanent; stops every ad format</td><td>{p['removeads']}</td></tr>"
+    )
+    if "unlock" in p:
+        rows.append(
+            f"<tr><td>Unlock All Levels</td><td>One payment, permanent; unlocks all levels immediately</td><td>{p['unlock']}</td></tr>"
+        )
     return rows + [
-        f"<tr><td>Remove Ads</td><td>One payment, permanent; stops every ad format</td><td>{p['removeads']}</td></tr>",
         f"<tr><td>Starter Pack</td><td>One payment, permanent; a coin bundle and five hints, once</td>"
         f"<td>{p['starter']}</td></tr>",
         f"<tr><td>Coins — small</td><td>Consumable, spent in the game</td><td>{p['coins_small']}</td></tr>",
@@ -2452,15 +2530,22 @@ def purchase_terms(app: dict) -> list[str]:
 def terms(app: dict) -> str:
     name, mail = app["name"], app.get("email", EMAIL)
     updated = app.get("updated", UPDATED)
-    body = [nav(app), f"<h1>{name} Terms of Use</h1>",
-            f'<p style="opacity:.6">Last updated {updated}. These terms cover {name} for iPhone and every purchase made '
-            "inside it.</p>",
-            "<h2>Licence</h2>",
-            f'<p>{name} is licensed, not sold, to you for use on Apple devices you own or control, under Apple\'s standard '
-            f'End User License Agreement: <a href="{EULA}">{EULA}</a>. Where these terms and Apple\'s agreement differ, '
-            "Apple's agreement governs the licensed application itself. Nothing in these terms limits rights Apple's EULA "
-            "gives you.</p>",
-            *purchase_terms(app),
+    upfront = bool(app.get("upfront_price"))
+    subtitle = (
+        f'<p style="opacity:.6">Last updated {updated}. These terms cover {name} for iPhone.</p>'
+        if upfront else
+        f'<p style="opacity:.6">Last updated {updated}. These terms cover {name} for iPhone and every purchase made '
+        "inside it.</p>"
+    )
+    restore_block = (
+        [
+            "<h2>Redownloading</h2>",
+            "<p>To install on another iPhone or after deleting the app, open the App Store signed in with the same "
+            "Apple Account that bought it and download it again at no extra charge. Purchases cannot be transferred "
+            f'between Apple Accounts. If you have trouble redownloading, write to <a href="mailto:{mail}">{mail}</a>.</p>',
+        ]
+        if upfront else
+        [
             "<h2>Restoring a purchase</h2>",
             "<p>Tap <em>Restore Purchases</em> on the purchase screen, signed in with the same Apple Account that bought "
             "it. Purchases cannot be transferred between Apple Accounts. "
@@ -2469,15 +2554,30 @@ def terms(app: dict) -> str:
                if app.get("subs", True) else
                "If a restore does not bring a purchase back, write to "
                f'<a href="mailto:{mail}">{mail}</a> with the product name and the date of purchase.</p>'),
+        ]
+    )
+    refund_tail = (
+        ""
+        if upfront else
+        " A refunded purchase stops unlocking Pro; work you already saved on the device is kept."
+        if app.get("subs", True) else
+        " If Apple refunds Remove Ads, banners and interstitials can return. Your puzzle progress stays on the phone."
+        if app["prices"].keys() == {"removeads"} else
+        " A refunded purchase is removed from your Apple Account; coins you already spent and levels you already "
+        "cleared on the device are kept."
+    )
+    body = [nav(app), f"<h1>{name} Terms of Use</h1>",
+            subtitle,
+            "<h2>Licence</h2>",
+            f'<p>{name} is licensed, not sold, to you for use on Apple devices you own or control, under Apple\'s standard '
+            f'End User License Agreement: <a href="{EULA}">{EULA}</a>. Where these terms and Apple\'s agreement differ, '
+            "Apple's agreement governs the licensed application itself. Nothing in these terms limits rights Apple's EULA "
+            "gives you.</p>",
+            *purchase_terms(app),
+            *restore_block,
             "<h2>Refunds</h2>",
             "<p>Refunds are handled by Apple, not by us — we cannot see or reverse a charge. Request one at "
-            f'<a href="{REPORT_PROBLEM}">{REPORT_PROBLEM}</a>. '
-            + ("A refunded purchase stops unlocking Pro; work you already saved on the device is kept.</p>"
-               if app.get("subs", True) else
-               "If Apple refunds Remove Ads, banners and interstitials can return. Your puzzle progress stays on the phone.</p>"
-               if app["prices"].keys() == {"removeads"} else
-               "A refunded purchase is removed from your Apple Account; coins you already spent and levels you already "
-               "cleared on the device are kept.</p>"),
+            f'<a href="{REPORT_PROBLEM}">{REPORT_PROBLEM}</a>.{refund_tail}</p>',
             "<h2>What you may not do</h2>",
             "<p>Do not redistribute the app or its content, resell access, reverse-engineer it except where the law "
             "allows, remove proprietary notices, or use the app to break the law. Do not use the app's output as if it "
@@ -2494,12 +2594,15 @@ def terms(app: dict) -> str:
     )
     body.append("<h2>Changes to these terms</h2>")
     body.append(
-        "<p>A change appears at this address with a new date above. "
-        + ("A change to what a purchase includes applies from your next renewal, not to a period you have already paid "
-           "for.</p>"
+        "<p>A change appears at this address with a new date above."
+        + (""
+           if upfront else
+           " A change to what a purchase includes applies from your next renewal, not to a period you have already paid "
+           "for."
            if app.get("subs", True) else
-           "A change to what a purchase includes applies from your next purchase, not to something you have already "
-           "bought.</p>")
+           " A change to what a purchase includes applies from your next purchase, not to something you have already "
+           "bought.")
+        + "</p>"
     )
     return head(f"{name} Terms of Use") + "\n".join(body) + "\n" + tail(app)
 
@@ -2525,7 +2628,7 @@ def support(app: dict) -> str:
             "<em>Restore Purchases</em>, and make sure the device is signed in with the same Apple Account that bought "
             "it. Purchases cannot be moved between Apple Accounts.</p>",
         ]
-        if app["prices"].keys() != {"removeads"}:
+        if app.get("subs", True):
             body += [
                 "<h2>Cancel a subscription</h2>",
                 "<p><code>iOS Settings → Apple Account → Subscriptions</code>. Cancelling stops the next renewal and keeps "
@@ -2534,6 +2637,12 @@ def support(app: dict) -> str:
         body += [
             "<h2>Refunds</h2>",
             f'<p>We cannot issue refunds — Apple handles all billing. Request one at '
+            f'<a href="{REPORT_PROBLEM}">{REPORT_PROBLEM}</a>.</p>',
+        ]
+    elif app.get("upfront_price"):
+        body += [
+            "<h2>Refunds</h2>",
+            f'<p>We cannot issue refunds — Apple handles all App Store billing. Request one at '
             f'<a href="{REPORT_PROBLEM}">{REPORT_PROBLEM}</a>.</p>',
         ]
     body += [
@@ -2582,7 +2691,6 @@ def obsolete(what: str) -> str:
         + "<p>Each app now has its own pages, because they no longer collect the same things. "
           "Pick the app you are using:</p>"
         + apps_table()
-        + f'<p>Contact: <a href="mailto:{EMAIL}">{EMAIL}</a></p>'
         + tail()
     )
 
@@ -2613,7 +2721,6 @@ def index() -> str:
         + f'<p style="opacity:.6">Privacy policies, terms of use and support pages for the iOS apps in this account. '
           f"Last updated {UPDATED}.</p>"
         + apps_table()
-        + f'<p>Contact: <a href="mailto:{EMAIL}">{EMAIL}</a></p>'
         + tail()
     )
 
