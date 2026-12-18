@@ -2730,6 +2730,98 @@ APPS = [
              "buying or restoring Full Unlock through the App Store."),
         ],
     ),
+    dict(
+        slug="sunnystickers", name="Sunny Stickers: Pop & Play",
+        kids=True,
+        purpose="Sunny Stickers: Pop & Play is an offline Made for Kids (4+) 2D interactive sticker storybook where little hands place illustrated stickers into cozy scenes, discover playful Pair Reactions, and build a local My Sticker Album.",
+        local=[
+            "60 handcrafted cozy Story Scenes across sunny farms, ocean coves, bakeries, forest camps, picnic parks, and backyards, starting with 12 Free Starter Story Scenes.",
+            "120 illustrated 2D stickers with tactile bounce, gentle sparkle feedback, and silly Pair Reactions when friendly characters meet.",
+            "A local My Sticker Album stored strictly on your device — completely offline with no account, no cloud sync, and no external links accessible to children.",
+            "Built for Apple Guideline 1.3 Kids & Family (4+): zero ads, zero AdMob, zero third-party analytics or tracking SDKs, and an adult Parental Gate protecting purchases and parent links.",
+        ],
+        free=(
+            "12 Free Starter Story Scenes are completely free to play with zero ads and zero tracking. An optional "
+            "one-time non-consumable purchase, Full Album Unlock ($3.99 in the US), is protected behind an adult "
+            "Parental Gate and permanently unlocks all 60 Story Scenes and all 120 stickers. Nothing renews."
+        ),
+        prices=dict(unlock="$3.99"),
+        non_consumables=[
+            ("Full Album Unlock", "One-time non-consumable purchase behind an adult Parental Gate. Permanently unlocks all 60 Story Scenes and all 120 stickers.", "$3.99"),
+        ],
+        refund_unit="scenes",
+        subs=False,
+        analytics=False, crash=False, ads=False, tracking=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("What is free and what does Full Album Unlock include?",
+             "12 Free Starter Story Scenes are completely free and ad-free. Full Album Unlock ($3.99 in the US) is an "
+             "optional one-time purchase behind an adult Parental Gate that permanently unlocks all 60 Story Scenes "
+             "and all 120 stickers."),
+            ("Is this app safe for young children (Apple Guideline 1.3)?",
+             "Yes. Sunny Stickers: Pop & Play is designed for Kids & Family (ages 4+) with zero data collected, zero "
+             "ads, zero AdMob, zero third-party analytics or tracking SDKs, and no social or external links outside the "
+             "adult Parental Gate."),
+            ("How does the Parental Gate work?",
+             "Before opening the Parent Sheet for Full Album Unlock, Restore Purchases, or external legal/support "
+             "links, an adult must solve a simple on-screen verification prompt so children cannot accidentally buy "
+             "anything or leave the app."),
+            ("How do I restore Full Album Unlock on a new device?",
+             "Pass the Parental Gate to open the Parent Sheet and tap Restore Purchases while signed in with the same "
+             "Apple Account that made the purchase."),
+            ("Where is My Sticker Album saved, and does it work offline?",
+             "Everything — all Story Scenes, stickers, Pair Reactions, and your My Sticker Album — runs 100% offline "
+             "and is saved locally on your device only. An internet connection is only needed when an adult buys or "
+             "restores Full Album Unlock through the App Store."),
+        ],
+    ),
+    dict(
+        slug="picnicpals", name="Picnic Pals: Forest Guard",
+        kids=True,
+        purpose="Picnic Pals: Forest Guard is an offline Made for Kids (4+) 2D garden lane-strategy game where six friendly woodland animal pals protect picnic cakes across sunlit meadows with gentle Cozy or Normal play speeds.",
+        local=[
+            "80 colorful garden stages across sunlit meadows, starting with 20 Free Starter garden stages.",
+            "Six cheerful woodland animal pals with Cozy speed (0.75x) and Normal speed (1.0x) toggles and non-violent, playful giggle retreats.",
+            "All stage progress and preferences stay strictly offline on your device with no account, no cloud sync, and no external links accessible to children.",
+            "Built for Apple Guideline 1.3 Kids & Family (4+): zero ads, zero AdMob, zero third-party analytics or tracking SDKs, and an adult Parental Gate protecting purchases and parent links.",
+        ],
+        free=(
+            "20 Free Starter garden stages are completely free to play with zero ads and zero tracking. An optional "
+            "one-time non-consumable purchase, Full Adventure Unlock ($3.99 in the US), is protected behind an adult "
+            "Parental Gate and permanently unlocks all 80 garden stages. Nothing renews."
+        ),
+        prices=dict(unlock="$3.99"),
+        non_consumables=[
+            ("Full Adventure Unlock", "One-time non-consumable purchase behind an adult Parental Gate. Permanently unlocks all 80 garden stages.", "$3.99"),
+        ],
+        refund_unit="stages",
+        subs=False,
+        analytics=False, crash=False, ads=False, tracking=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("What is free and what does Full Adventure Unlock include?",
+             "20 Free Starter garden stages are completely free and ad-free. Full Adventure Unlock ($3.99 in the US) "
+             "is an optional one-time purchase behind an adult Parental Gate that permanently unlocks all 80 garden "
+             "stages."),
+            ("Is this app safe for young children (Apple Guideline 1.3)?",
+             "Yes. Picnic Pals: Forest Guard is designed for Kids & Family (ages 4+) with zero data collected, zero "
+             "ads, zero AdMob, zero third-party analytics or tracking SDKs, non-violent gameplay, and no external "
+             "links outside the adult Parental Gate."),
+            ("How does the Parental Gate work?",
+             "Before opening the Parent Sheet for Full Adventure Unlock, Restore Purchases, or external legal/support "
+             "links, an adult must solve a simple on-screen verification prompt so children cannot accidentally buy "
+             "anything or leave the app."),
+            ("How do I restore Full Adventure Unlock on a new device?",
+             "Pass the Parental Gate to open the Parent Sheet and tap Restore Purchases while signed in with the same "
+             "Apple Account that made the purchase."),
+            ("Can my child play offline, and where is progress saved?",
+             "Yes. All garden stages, Cozy/Normal speed modes, and progress saves run 100% offline and stay locally "
+             "on your device only. An internet connection is only needed when an adult buys or restores Full "
+             "Adventure Unlock through the App Store."),
+        ],
+    ),
 ]
 
 
@@ -2779,9 +2871,14 @@ def privacy(app: dict) -> str:
     updated = app.get("updated", UPDATED)
     collect = [
         "No account, no sign-in, no profile. We never ask for your name, email address or phone number.",
-        "No advertising identifier and no advertising SDK are used by this app."
-        if not app["ads"] else
-        "Advertising identifiers are used only through Google AdMob, as described under <em>Ads</em> below.",
+        (
+            "Zero personal data collected. Zero ads, zero AdMob, zero advertising identifiers, and zero third-party "
+            "analytics, crash-reporting, or tracking SDKs are included in this app."
+            if app.get("kids") else
+            "No advertising identifier and no advertising SDK are used by this app."
+            if not app["ads"] else
+            "Advertising identifiers are used only through Google AdMob, as described under <em>Ads</em> below."
+        ),
     ]
     if app["analytics"]:
         collect.append(
@@ -2872,13 +2969,18 @@ def privacy(app: dict) -> str:
 
     if app.get("purchases", True):
         body.append("<h2>Purchases</h2>")
+        parental_gate_note = (
+            " All in-app purchases, Restore Purchases, and external links are strictly protected behind an adult "
+            "Parental Gate in compliance with Apple App Store Review Guideline 1.3."
+            if app.get("kids") else ""
+        )
         body.append(
             "<p>Payment for any purchase is handled entirely by Apple through your Apple Account. We never see your card, "
             "your billing address or your Apple Account credentials. Apple tells the app whether an entitlement is active; "
             "the receipt stays on your device"
             + (" and, for a subscription, with Apple. " if app.get("subs", True) else ". ")
             + "Apple's handling of your data is "
-            f'described at <a href="{APPLE_PRIVACY}">{APPLE_PRIVACY}</a>.</p>'
+            f'described at <a href="{APPLE_PRIVACY}">{APPLE_PRIVACY}</a>.{parental_gate_note}</p>'
         )
 
     if app["ads"] or app["analytics"] or app["crash"]:
@@ -2900,10 +3002,20 @@ def privacy(app: dict) -> str:
            if app.get("export", True) else ".</p>")
     )
     body.append("<h2>Children</h2>")
-    body.append(
-        "<p>This app is not directed at children under 13, and we do not knowingly collect personal information from "
-        "anyone, including children.</p>"
-    )
+    if app.get("kids"):
+        body.append(
+            "<p>This app is designed for children and families (ages 4+) in compliance with Apple App Store Review "
+            "Guideline 1.3 (Kids Category), COPPA, and GDPR-K. We collect zero personal information from children or "
+            "adults. The app contains zero ads, zero AdMob or advertising SDKs, zero third-party analytics or tracking "
+            "SDKs, zero behavioral profiling, and zero social features. Every optional in-app purchase, Restore "
+            "Purchases action, and external link is protected behind an adult Parental Gate. Parents or guardians "
+            f'with questions may contact us anytime at <a href="mailto:{mail}">{mail}</a>.</p>'
+        )
+    else:
+        body.append(
+            "<p>This app is not directed at children under 13, and we do not knowingly collect personal information from "
+            "anyone, including children.</p>"
+        )
     body.append("<h2>Your rights</h2>")
     # Only an app that ships Google SDKs has Google-held data to write about; the
     # no-collection apps must not claim collection in the same paragraph.
@@ -3039,8 +3151,11 @@ def terms(app: dict) -> str:
         if upfront else
         [
             "<h2>Restoring a purchase</h2>",
-            "<p>Tap <em>Restore Purchases</em> on the purchase screen, signed in with the same Apple Account that bought "
-            "it. Purchases cannot be transferred between Apple Accounts. "
+            ("<p>Pass the adult Parental Gate to open the Parent Sheet and tap <em>Restore Purchases</em>, signed in "
+             "with the same Apple Account that bought it. Purchases cannot be transferred between Apple Accounts. "
+             if app.get("kids") else
+             "<p>Tap <em>Restore Purchases</em> on the purchase screen, signed in with the same Apple Account that bought "
+             "it. Purchases cannot be transferred between Apple Accounts. ")
             + ("If a restore does not bring Pro back, write to "
                f'<a href="mailto:{mail}">{mail}</a> with the product name and the date of purchase.</p>'
                if app.get("subs", True) else
@@ -3053,7 +3168,7 @@ def terms(app: dict) -> str:
         if upfront else
         " A refunded purchase stops unlocking Pro; work you already saved on the device is kept."
         if app.get("subs", True) else
-        " If Apple refunds a purchase, that entitlement is removed from your Apple Account and locked chapters return "
+        f" If Apple refunds a purchase, that entitlement is removed from your Apple Account and locked {app.get('refund_unit', 'chapters')} return "
         "to the free tier. Your saved progress stays on the phone."
         if app.get("non_consumables") and not app["ads"] else
         " If Apple refunds a purchase, that entitlement is removed from your Apple Account (for example, refunding "
@@ -3122,9 +3237,16 @@ def support(app: dict) -> str:
     if app.get("purchases", True):
         body += [
             "<h2>Purchases and restoring</h2>",
-            "<p>Purchases are handled by Apple. On a new phone or after reinstalling, open the purchase screen, tap "
-            "<em>Restore Purchases</em>, and make sure the device is signed in with the same Apple Account that bought "
-            "it. Purchases cannot be moved between Apple Accounts.</p>",
+            (
+                "<p>Purchases are handled by Apple and are protected behind an adult Parental Gate. On a new device "
+                "or after reinstalling, pass the Parental Gate to open the Parent Sheet, tap <em>Restore Purchases</em>, "
+                "and make sure the device is signed in with the same Apple Account that bought it. Purchases cannot be "
+                "moved between Apple Accounts.</p>"
+                if app.get("kids") else
+                "<p>Purchases are handled by Apple. On a new phone or after reinstalling, open the purchase screen, tap "
+                "<em>Restore Purchases</em>, and make sure the device is signed in with the same Apple Account that bought "
+                "it. Purchases cannot be moved between Apple Accounts.</p>"
+            ),
         ]
         if app.get("subs", True):
             body += [
