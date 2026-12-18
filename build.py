@@ -2638,6 +2638,98 @@ APPS = [
              "buying or restoring Full Unlock through the App Store."),
         ],
     ),
+    dict(
+        slug="teahouseclues", name="Teahouse Clues: Cozy Rooms",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose=(
+            "Teahouse Clues: Cozy Rooms is an offline 2D cozy room puzzle where you explore sunlit hand-drawn rooms, "
+            "inspect mechanical curios, and unlock warm wooden doors through fair logic."
+        ),
+        local=[
+            "150 handcrafted sunlit cozy rooms across six themed chapters, starting with a free 20-room Chapter 1.",
+            "Inspect teapots, brass keys, dials, scales, sliding bolts, and postcard grids to solve each room with "
+            "clear visual clues and zero guesswork.",
+            "Unlimited undo, instant room reset, and gentle step-by-step hints run locally on your device with no timer "
+            "and completely ad-free play.",
+            "Your chapter progress, unlocked rooms, and settings stay on your device with no account and no cloud sync.",
+        ],
+        free=(
+            "Chapter 1 (20 sunlit cozy rooms) is free to play and completely ad-free. An optional one-time "
+            "non-consumable purchase, Full Unlock ($3.99 in the US), permanently unlocks all remaining chapters and "
+            "all 150 rooms. Nothing renews."
+        ),
+        prices=dict(unlock="$3.99"),
+        non_consumables=[
+            ("Full Unlock", "One-time non-consumable purchase. Permanently unlocks all chapters and all 150 rooms.", "$3.99"),
+        ],
+        subs=False,
+        analytics=False, crash=False, ads=False, tracking=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("What is free and what does Full Unlock include?",
+             "Chapter 1 (the first 20 sunlit cozy rooms) is completely free and ad-free. Full Unlock ($3.99 in the US) "
+             "is an optional one-time purchase that permanently unlocks all remaining chapters and all 150 rooms."),
+            ("Are there any third-party banners, analytics SDKs, or recurring charges?",
+             "No. Teahouse Clues: Cozy Rooms is completely ad-free, includes zero third-party advertising or analytics "
+             "SDKs, and has zero recurring charges. Full Unlock is paid once and never renews."),
+            ("How do I restore Full Unlock on a new phone?",
+             "Open the unlock screen and tap Restore Purchases while signed in with the same Apple Account that made "
+             "the purchase."),
+            ("Where is my progress saved?",
+             "On this device only. There is no account and no cloud sync, so deleting the app removes local progress."),
+            ("Can I play offline?",
+             "Yes. Every room, undo step, and hint works offline. An internet connection is only needed when buying or "
+             "restoring Full Unlock through the App Store."),
+        ],
+    ),
+    dict(
+        slug="mirrordusk", name="Mirror Dusk: Twin Paths",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose=(
+            "Mirror Dusk: Twin Paths is an offline 2D dual-polarity mirror puzzle where you guide twin spirits in "
+            "unison across woodblock boards using polarity prisms and anchor stones."
+        ),
+        local=[
+            "150 handcrafted dual-polarity mirror puzzles across themed chapters, starting with a free 20-level Chapter 1.",
+            "Swipe once to move both spirits under mirror, parallel, or rotated rules, flipping tile polarity through "
+            "amber prisms to reach both dusk gates together.",
+            "Unlimited undo, quick restart, and built-in hints run locally on your device with no timer and completely "
+            "ad-free play.",
+            "Your chapter progress, cleared levels, and settings stay on your device with no account and no cloud sync.",
+        ],
+        free=(
+            "Chapter 1 (20 dual-polarity mirror puzzles) is free to play and completely ad-free. An optional one-time "
+            "non-consumable purchase, Full Unlock ($3.99 in the US), permanently unlocks all remaining chapters and "
+            "all 150 levels. Nothing renews."
+        ),
+        prices=dict(unlock="$3.99"),
+        non_consumables=[
+            ("Full Unlock", "One-time non-consumable purchase. Permanently unlocks all chapters and all 150 levels.", "$3.99"),
+        ],
+        subs=False,
+        analytics=False, crash=False, ads=False, tracking=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("What is free and what does Full Unlock include?",
+             "Chapter 1 (the first 20 dual-polarity mirror puzzles) is completely free and ad-free. Full Unlock ($3.99 "
+             "in the US) is an optional one-time purchase that permanently unlocks all remaining chapters and all 150 levels."),
+            ("Are there any third-party banners, analytics SDKs, or recurring charges?",
+             "No. Mirror Dusk: Twin Paths is completely ad-free, includes zero third-party advertising or analytics "
+             "SDKs, and has zero recurring charges. Full Unlock is paid once and never renews."),
+            ("How do I restore Full Unlock on a new phone?",
+             "Open the unlock screen and tap Restore Purchases while signed in with the same Apple Account that made "
+             "the purchase."),
+            ("Where is my progress saved?",
+             "On this device only. There is no account and no cloud sync, so deleting the app removes local progress."),
+            ("Can I play offline?",
+             "Yes. Every mirror puzzle, undo step, and hint works offline. An internet connection is only needed when "
+             "buying or restoring Full Unlock through the App Store."),
+        ],
+    ),
 ]
 
 
