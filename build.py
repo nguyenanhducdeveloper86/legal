@@ -2822,6 +2822,64 @@ APPS = [
              "Adventure Unlock through the App Store."),
         ],
     ),
+    dict(
+        slug="mochidrop", name="Mochi Drop: Cozy Bowl",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose=(
+            "Mochi Drop: Cozy Bowl (Bundle ID: com.xcapeai.game.mochidrop) is a 100% offline 2D wagashi physics "
+            "merge puzzle game where you drop handcrafted mochi treats into a carved hinoki wood bowl, trigger "
+            "pentatonic merge chains, and play completely ad-free."
+        ),
+        local=[
+            "100 handcrafted levels across 5 sunlit teahouse chapters, starting with a Free Starter Chapter 1 (20 Warm Tea Counter levels) completely free with zero ads.",
+            "11 expressive illustrated wagashi treats, soft physics merging inside a carved hinoki bowl, Gentle Shake nudges, 30 deterministic Daily Bowls, and Endless Cozy Bowl mode.",
+            "100% offline gameplay with zero ads, zero AdMob, zero App Tracking Transparency (ATT) prompts, zero analytics SDKs, zero tracking, and App Privacy declared as Data Not Collected.",
+            "Your chapter progress, best scores, Daily Bowl clears, and audio or haptics settings stay locally on your device with no account and no cloud sync.",
+        ],
+        lines=[
+            "<p><strong>Data Not Collected (100% offline).</strong> Mochi Drop: Cozy Bowl contains zero ads, zero "
+            "AdMob or third-party advertising SDKs, zero App Tracking Transparency (ATT) requests, zero analytics "
+            "or crash-reporting SDKs, and zero cross-app tracking. Gameplay runs entirely offline on your device.</p>",
+        ],
+        free=(
+            "Free Starter: Chapter 1 (20 Warm Tea Counter levels) is free to play with zero ads. One optional "
+            "one-time non-consumable In-App Purchase, Full Unlock — Full Cozy Bakery "
+            "(<code>com.xcapeai.game.mochidrop.full</code>, $3.99 in the US), permanently unlocks Chapters 2–5 "
+            "(80 additional levels), all 30 Daily Bowls, and Endless Cozy Bowl. Nothing renews and there are no "
+            "recurring charges."
+        ),
+        prices=dict(unlock="$3.99"),
+        non_consumables=[
+            (
+                "Full Unlock — Full Cozy Bakery (<code>com.xcapeai.game.mochidrop.full</code>)",
+                "One-time non-consumable purchase. Permanently unlocks Chapters 2–5 (80 more levels), all 30 Daily Bowls, and Endless Cozy Bowl.",
+                "$3.99",
+            ),
+        ],
+        subs=False,
+        analytics=False, crash=False, ads=False, tracking=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("What is free and what does Full Unlock include?",
+             "Chapter 1 (the first 20 Warm Tea Counter levels) is completely free with zero ads. Full Unlock — Full "
+             "Cozy Bakery (com.xcapeai.game.mochidrop.full, $3.99 in the US) is a single one-time non-consumable "
+             "purchase that permanently unlocks Chapters 2–5 (80 more levels), all 30 Daily Bowls, and Endless Cozy Bowl."),
+            ("Are there any ads, tracking, analytics, or recurring fees?",
+             "No. Mochi Drop: Cozy Bowl is 100% offline with zero ads, zero AdMob, zero ATT tracking, zero analytics "
+             "SDKs, Data Not Collected, and zero recurring fees. Full Unlock is paid once and never renews."),
+            ("How do I restore Full Unlock on a new device?",
+             "Open Settings or the Unlock sheet and tap Restore Purchases while signed in with the same Apple "
+             "Account that made the purchase."),
+            ("Where is my progress saved?",
+             "Locally on this device only. There is no account and no cloud sync, so deleting the app removes local "
+             "progress and best scores."),
+            ("Can I play offline?",
+             "Yes. Every chapter level, Daily Bowl, and Endless Cozy Bowl runs 100% offline. An internet connection "
+             "is only needed when buying or restoring Full Unlock through the App Store."),
+        ],
+    ),
 ]
 
 
