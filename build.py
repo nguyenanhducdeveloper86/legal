@@ -2250,6 +2250,264 @@ APPS = [
              "at no extra charge."),
         ],
     ),
+    dict(
+        slug="ragdollsmashlab", name="Ragdoll Smash Lab",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose=(
+            "Ragdoll Smash Lab is an offline 3D stickman physics sandbox where you launch, grab, and fling ragdoll "
+            "stickmen through interactive lab props and 300 physics missions."
+        ),
+        local=[
+            "3D ragdoll stickman physics with tap-to-launch impulses, grab-and-fling controls, and destructible crates.",
+            "6 free physics toys included in sandbox mode plus 300 structured physics goals that work offline.",
+            "Your mission progress, unlocked workshop presets, and settings are saved on your device.",
+            "No game account, no sign-in, and no cloud sync.",
+        ],
+        free=(
+            "The game is free with ads. Optional one-time non-consumable purchases include Remove Ads ($3.99), "
+            "Toy Workshop ($4.99), and Starter Pack ($2.99). Every purchase is charged once and never renews."
+        ),
+        prices=dict(removeads="$3.99"),
+        non_consumables=[
+            ("Remove Ads", "One-time non-consumable purchase. Permanently stops banner and interstitial ads.", "$3.99"),
+            ("Toy Workshop", "One-time non-consumable purchase. Permanently unlocks the full Toy Workshop lab set.", "$4.99"),
+            ("Starter Pack", "One-time non-consumable purchase. Permanent starter bundle for your lab.", "$2.99"),
+        ],
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the shop. If you reinstall or switch phones, tap Restore Purchases in the shop while "
+             "signed in with the same Apple Account."),
+            ("Are any purchases recurring?",
+             "No. Remove Ads, Toy Workshop, and Starter Pack are all one-time non-consumable purchases. Nothing renews."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Ragdoll Smash Lab. "
+             "In the EEA and UK, Google's consent form lets you decline personalised ads while still seeing non-personalised ads."),
+            ("Where is my progress saved?",
+             "On this device only. There is no game account or cloud sync, so deleting the app deletes local progress."),
+            ("Can I play offline?",
+             "Yes. Sandbox mode and all 300 physics missions work offline. Ads and buying or restoring purchases require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="knockoutslap3d", name="Knockout Slap & Counter 3D",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose=(
+            "Knockout Slap & Counter 3D is an offline 3D stickman timing game where you read the power meter, slip "
+            "incoming strikes, counter back, and launch ragdoll rivals across the arena."
+        ),
+        local=[
+            "Timing-based slap meter, slip-and-counter defense windows, and slow-motion 3D ragdoll knockouts.",
+            "In-game 3D stickman customizer for headbands, gear, and styles.",
+            "All stages and skill progression run locally on your device with no pay-to-win walls.",
+            "Your match progress, customizations, and settings are saved on your phone with no account.",
+        ],
+        free=(
+            "The game is free with ads. Optional one-time non-consumable purchases include Remove Ads ($3.99), "
+            "3D Customizer Pack ($4.99), and Starter Pack ($2.99). Every purchase is charged once and never renews."
+        ),
+        prices=dict(removeads="$3.99"),
+        non_consumables=[
+            ("Remove Ads", "One-time non-consumable purchase. Permanently stops banner and interstitial ads.", "$3.99"),
+            ("3D Customizer Pack", "One-time non-consumable purchase. Permanently unlocks the full 3D customizer collection.", "$4.99"),
+            ("Starter Pack", "One-time non-consumable purchase. Permanent starter bundle for your fighter.", "$2.99"),
+        ],
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the shop. If you reinstall or switch phones, tap Restore Purchases in the shop while "
+             "signed in with the same Apple Account."),
+            ("Are any purchases recurring?",
+             "No. Remove Ads, 3D Customizer Pack, and Starter Pack are all one-time non-consumable purchases. Nothing renews."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Knockout Slap & Counter 3D. "
+             "In the EEA and UK, Google's consent form lets you decline personalised ads while still seeing non-personalised ads."),
+            ("Where is my progress saved?",
+             "On this device only. There is no game account or cloud sync, so deleting the app deletes local progress."),
+            ("Can I play offline?",
+             "Yes. Matches and customization work offline. Ads and buying or restoring purchases require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="rooftopbrawl3d", name="Rooftop Brawl 3D",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose=(
+            "Rooftop Brawl 3D is an offline 3D stickman arena brawler where you punch, grab, and ring-out physics "
+            "rivals across rooftops, barges, and spring towers."
+        ),
+        local=[
+            "3D stickman ragdoll combat with punches, grabs, slow-motion knockouts, and domino ring-out combos.",
+            "6 physics arenas and 300 offline stages with zero network locks.",
+            "Your stage progress, unlocked fighters, and settings are saved locally on your device.",
+            "No game account, no sign-in, and no cloud sync.",
+        ],
+        free=(
+            "The game is free with ads. Optional one-time non-consumable purchases include Remove Ads ($3.99), "
+            "Fighter Roster Pack ($4.99), and Starter Pack ($2.99). Every purchase is charged once and never renews."
+        ),
+        prices=dict(removeads="$3.99"),
+        non_consumables=[
+            ("Remove Ads", "One-time non-consumable purchase. Permanently stops banner and interstitial ads.", "$3.99"),
+            ("Fighter Roster Pack", "One-time non-consumable purchase. Permanently unlocks the full Fighter Roster Pack.", "$4.99"),
+            ("Starter Pack", "One-time non-consumable purchase. Permanent starter bundle for your brawler.", "$2.99"),
+        ],
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the shop. If you reinstall or switch phones, tap Restore Purchases in the shop while "
+             "signed in with the same Apple Account."),
+            ("Are any purchases recurring?",
+             "No. Remove Ads, Fighter Roster Pack, and Starter Pack are all one-time non-consumable purchases. Nothing renews."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Rooftop Brawl 3D. "
+             "In the EEA and UK, Google's consent form lets you decline personalised ads while still seeing non-personalised ads."),
+            ("Where is my progress saved?",
+             "On this device only. There is no game account or cloud sync, so deleting the app deletes local progress."),
+            ("Can I play offline?",
+             "Yes. All 6 arenas and 300 stages work offline. Ads and buying or restoring purchases require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="stickmancrash3d", name="Stickman Catapult Crash 3D",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose=(
+            "Stickman Catapult Crash 3D is an offline 3D stickman stunt physics game where you pull, launch, and "
+            "smash through 3D towers, vehicles, and spring traps with chain-reaction ragdoll physics."
+        ),
+        local=[
+            "Pull-and-launch stunt mechanics with slow-motion peak impacts and chain-reaction 3D tower collapses.",
+            "300 stunt courses plus 8 stunt vehicles and spring traps running locally on your device.",
+            "Instant retry between runs with progress and garage unlocks saved on your phone.",
+            "No game account, no sign-in, and no cloud sync.",
+        ],
+        free=(
+            "The game is free with ads. Optional one-time non-consumable purchases include Remove Ads ($3.99), "
+            "Stunt Garage ($4.99), and Starter Pack ($2.99). Every purchase is charged once and never renews."
+        ),
+        prices=dict(removeads="$3.99"),
+        non_consumables=[
+            ("Remove Ads", "One-time non-consumable purchase. Permanently stops banner and interstitial ads.", "$3.99"),
+            ("Stunt Garage", "One-time non-consumable purchase. Permanently unlocks the full Stunt Garage vehicle set.", "$4.99"),
+            ("Starter Pack", "One-time non-consumable purchase. Permanent starter bundle for your stunt runs.", "$2.99"),
+        ],
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the shop. If you reinstall or switch phones, tap Restore Purchases in the shop while "
+             "signed in with the same Apple Account."),
+            ("Are any purchases recurring?",
+             "No. Remove Ads, Stunt Garage, and Starter Pack are all one-time non-consumable purchases. Nothing renews."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Stickman Catapult Crash 3D. "
+             "In the EEA and UK, Google's consent form lets you decline personalised ads while still seeing non-personalised ads."),
+            ("Where is my progress saved?",
+             "On this device only. There is no game account or cloud sync, so deleting the app deletes local progress."),
+            ("Can I play offline?",
+             "Yes. All 300 courses and stunt vehicles work offline. Ads and buying or restoring purchases require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="stickmanweaponduel3d", name="Stickman Blade & Hammer 3D",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose=(
+            "Stickman Blade & Hammer 3D is an offline 3D stickman weapon-duel game where you swing, clash, trigger "
+            "active weapon skills, and disarm rivals across 300 physics arenas."
+        ),
+        local=[
+            "Physics-driven 3D blade and hammer clashes with one-tap active weapon skills and slow-motion ragdoll knockouts.",
+            "12 balanced 3D physics weapons earnable through gameplay and 300 offline duel arenas.",
+            "Your arena progress, earned coins, unlocked weapons, and settings are saved on your device.",
+            "No game account, no sign-in, and no cloud sync.",
+        ],
+        free=(
+            "The game is free with ads. Optional one-time non-consumable purchases include Remove Ads ($3.99), "
+            "Master Arsenal ($4.99), and Starter Pack ($2.99). Every purchase is charged once and never renews."
+        ),
+        prices=dict(removeads="$3.99"),
+        non_consumables=[
+            ("Remove Ads", "One-time non-consumable purchase. Permanently stops banner and interstitial ads.", "$3.99"),
+            ("Master Arsenal", "One-time non-consumable purchase. Permanently unlocks the full Master Arsenal weapon set.", "$4.99"),
+            ("Starter Pack", "One-time non-consumable purchase. Permanent starter bundle for your duelist.", "$2.99"),
+        ],
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the shop. If you reinstall or switch phones, tap Restore Purchases in the shop while "
+             "signed in with the same Apple Account."),
+            ("Are any purchases recurring?",
+             "No. Remove Ads, Master Arsenal, and Starter Pack are all one-time non-consumable purchases. Nothing renews."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Stickman Blade & Hammer 3D. "
+             "In the EEA and UK, Google's consent form lets you decline personalised ads while still seeing non-personalised ads."),
+            ("Where is my progress saved?",
+             "On this device only. There is no game account or cloud sync, so deleting the app deletes local progress."),
+            ("Can I play offline?",
+             "Yes. All 300 arenas and weapon duels work offline. Ads and buying or restoring purchases require an internet connection."),
+        ],
+    ),
+    dict(
+        slug="stickmankungfu3d", name="Stickman Kung-Fu Parry 3D",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose=(
+            "Stickman Kung-Fu Parry 3D is an offline 3D stickman martial-arts reflex game where you tap left and right "
+            "to chain combos, land slow-motion parries, and kick projectiles back across 6 dojos."
+        ),
+        local=[
+            "Two-side left-and-right martial-arts controls with slow-motion parries, spinning kicks, and projectile reflections.",
+            "6 3D dojos and 300 fair combat waves designed around pure reflex timing.",
+            "Your dojo progress, combo records, and settings are saved on your device.",
+            "No game account, no sign-in, and no cloud sync.",
+        ],
+        free=(
+            "The game is free with ads. Optional one-time non-consumable purchases include Remove Ads ($3.99), "
+            "Grandmaster Dojo ($4.99), and Starter Pack ($2.99). Every purchase is charged once and never renews."
+        ),
+        prices=dict(removeads="$3.99"),
+        non_consumables=[
+            ("Remove Ads", "One-time non-consumable purchase. Permanently stops banner and interstitial ads.", "$3.99"),
+            ("Grandmaster Dojo", "One-time non-consumable purchase. Permanently unlocks the full Grandmaster Dojo pack.", "$4.99"),
+            ("Starter Pack", "One-time non-consumable purchase. Permanent starter bundle for your martial artist.", "$2.99"),
+        ],
+        subs=False,
+        analytics=False, crash=False, ads=True, tracking=True, rewarded=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("How do I remove the ads?",
+             "Buy Remove Ads in the shop. If you reinstall or switch phones, tap Restore Purchases in the shop while "
+             "signed in with the same Apple Account."),
+            ("Are any purchases recurring?",
+             "No. Remove Ads, Grandmaster Dojo, and Starter Pack are all one-time non-consumable purchases. Nothing renews."),
+            ("Can I turn off ad tracking?",
+             "Yes. Open iOS Settings → Privacy & Security → Tracking and turn off tracking for Stickman Kung-Fu Parry 3D. "
+             "In the EEA and UK, Google's consent form lets you decline personalised ads while still seeing non-personalised ads."),
+            ("Where is my progress saved?",
+             "On this device only. There is no game account or cloud sync, so deleting the app deletes local progress."),
+            ("Can I play offline?",
+             "Yes. All 6 dojos and 300 combat waves work offline. Ads and buying or restoring purchases require an internet connection."),
+        ],
+    ),
 ]
 
 
@@ -2339,8 +2597,13 @@ def privacy(app: dict) -> str:
 
     if app["ads"]:
         body.append("<h2>Ads</h2>")
-        remove_ads_only = app["prices"].keys() == {"removeads"}
-        if remove_ads_only:
+        has_non_consumables = bool(app.get("non_consumables"))
+        remove_ads_only = (not has_non_consumables) and (app["prices"].keys() == {"removeads"})
+        if has_non_consumables:
+            formats = "a banner and an occasional interstitial between rounds."
+            if app.get("rewarded"):
+                formats += " You can also choose to watch a rewarded video."
+        elif remove_ads_only:
             formats = "a banner and an occasional interstitial after a finished puzzle."
             if app.get("rewarded"):
                 formats += " You can also choose to watch a rewarded video."
@@ -2362,7 +2625,7 @@ def privacy(app: dict) -> str:
             "that at any time in iOS Settings → Privacy &amp; Security → Tracking, and read Google's practices at "
             f'<a href="{GOOGLE_PARTNER}">{GOOGLE_PARTNER}</a>.</p>'
         )
-        if remove_ads_only:
+        if remove_ads_only or has_non_consumables:
             optional_video = " Optional rewarded videos remain available." if app.get("rewarded") else ""
             body.append(
                 f"<p>Remove Ads stops banner and interstitial ad requests.{optional_video} "
@@ -2500,6 +2763,13 @@ def purchase_terms(app: dict) -> list[str]:
         "charged once to your Apple Account, at the price your App Store storefront shows before you confirm.</p>",
         "<table>\n<thead><tr><th>Purchase</th><th>What it is</th><th>Price</th></tr></thead>\n<tbody>",
     ]
+    if app.get("non_consumables"):
+        for item_name, item_desc, item_price in app["non_consumables"]:
+            rows.append(
+                f"<tr><td>{item_name}</td><td>{item_desc}</td><td>{item_price}</td></tr>"
+            )
+        rows.append("</tbody></table>")
+        return rows
     if p.keys() == {"removeads"}:
         rows += [
             f"<tr><td>Remove Ads</td><td>One payment, permanent. Stops banners and interstitials.</td>"
@@ -2561,6 +2831,9 @@ def terms(app: dict) -> str:
         if upfront else
         " A refunded purchase stops unlocking Pro; work you already saved on the device is kept."
         if app.get("subs", True) else
+        " If Apple refunds a purchase, that entitlement is removed from your Apple Account (for example, refunding "
+        "Remove Ads can allow banners and interstitials to return). Your saved progress stays on the phone."
+        if app.get("non_consumables") else
         " If Apple refunds Remove Ads, banners and interstitials can return. Your puzzle progress stays on the phone."
         if app["prices"].keys() == {"removeads"} else
         " A refunded purchase is removed from your Apple Account; coins you already spent and levels you already "
@@ -2735,6 +3008,8 @@ def main() -> None:
         if app.get("purchases", True):
             if app.get("subs", True):
                 assert app["prices"]["weekly"] and app["prices"]["lifetime"], app["slug"]
+            elif app.get("non_consumables"):
+                assert all(n and d and pr for n, d, pr in app["non_consumables"]), app["slug"]
             elif app["prices"].keys() == {"removeads"}:
                 assert app["prices"]["removeads"], app["slug"]
             else:
