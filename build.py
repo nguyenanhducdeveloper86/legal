@@ -2508,6 +2508,136 @@ APPS = [
              "Yes. All 6 dojos and 300 combat waves work offline. Ads and buying or restoring purchases require an internet connection."),
         ],
     ),
+    dict(
+        slug="cozyseats", name="Cozy Seats: Tiny Travelers",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose=(
+            "Cozy Seats: Tiny Travelers is an offline 2D spatial seating logic puzzle where you place tiny travelers "
+            "into seats so every guest's comfort and neighbor rules are satisfied."
+        ),
+        local=[
+            "150 handcrafted seating puzzles across themed chapters, starting with a free 20-level Chapter 1.",
+            "Drag and place travelers into trains, cafes, and lounges so every rule—quiet spots, window seats, and "
+            "preferred companions—fits together with zero guesswork.",
+            "Unlimited undo, restart, and built-in hints run entirely on your device with no timer and no ads.",
+            "Your chapter progress, cleared levels, and settings stay on your device with no account and no cloud sync.",
+        ],
+        free=(
+            "Chapter 1 (20 levels) is free to play with no ads. A single one-time non-consumable purchase, Full Unlock "
+            "($3.99 in the US), permanently unlocks all remaining chapters and all 150 levels. Nothing renews."
+        ),
+        prices=dict(unlock="$3.99"),
+        non_consumables=[
+            ("Full Unlock", "One-time non-consumable purchase. Permanently unlocks all chapters and all 150 levels.", "$3.99"),
+        ],
+        subs=False,
+        analytics=False, crash=False, ads=False, tracking=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("What is free and what does Full Unlock include?",
+             "Chapter 1 (the first 20 levels) is completely free with no ads. Full Unlock ($3.99 in the US) is a "
+             "single one-time purchase that permanently unlocks all remaining chapters and all 150 levels."),
+            ("Are there any ads, tracking, or recurring charges?",
+             "No. Cozy Seats: Tiny Travelers has zero ads, zero third-party ad or analytics SDKs, and zero recurring "
+             "charges. Full Unlock is paid once and never renews."),
+            ("How do I restore Full Unlock on a new phone?",
+             "Open the unlock screen and tap Restore Purchases while signed in with the same Apple Account that made "
+             "the purchase."),
+            ("Where is my progress saved?",
+             "On this device only. There is no account and no cloud sync, so deleting the app removes local progress."),
+            ("Can I play offline?",
+             "Yes. Every level, undo step, and hint works offline. An internet connection is only needed when buying "
+             "or restoring Full Unlock through the App Store."),
+        ],
+    ),
+    dict(
+        slug="driftwoodisle", name="Driftwood Isle: Log Bridges",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose=(
+            "Driftwood Isle: Log Bridges is an offline 2D island logic puzzle where you push and roll driftwood logs "
+            "across sandy shores to build sturdy bridges between quiet islands."
+        ),
+        local=[
+            "150 handcrafted island-crossing puzzles across themed chapters, starting with a free 20-level Chapter 1.",
+            "Push, roll, and align driftwood logs over shallow water and reefs to chart a path to the next cove.",
+            "Unlimited undo, quick reset, and calm step-by-step hints run locally on your device with no timer and no ads.",
+            "Your chapter progress, cleared islands, and preferences stay on your device with no account and no cloud sync.",
+        ],
+        free=(
+            "Chapter 1 (20 levels) is free to play with no ads. A single one-time non-consumable purchase, Full Unlock "
+            "($3.99 in the US), permanently unlocks all remaining chapters and all 150 levels. Nothing renews."
+        ),
+        prices=dict(unlock="$3.99"),
+        non_consumables=[
+            ("Full Unlock", "One-time non-consumable purchase. Permanently unlocks all chapters and all 150 levels.", "$3.99"),
+        ],
+        subs=False,
+        analytics=False, crash=False, ads=False, tracking=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("What is free and what does Full Unlock include?",
+             "Chapter 1 (the first 20 levels) is completely free with no ads. Full Unlock ($3.99 in the US) is a "
+             "single one-time purchase that permanently unlocks all remaining chapters and all 150 levels."),
+            ("Are there any ads, tracking, or recurring charges?",
+             "No. Driftwood Isle: Log Bridges has zero ads, zero third-party ad or analytics SDKs, and zero recurring "
+             "charges. Full Unlock is paid once and never renews."),
+            ("How do I restore Full Unlock on a new phone?",
+             "Open the unlock screen and tap Restore Purchases while signed in with the same Apple Account that made "
+             "the purchase."),
+            ("Where is my progress saved?",
+             "On this device only. There is no account and no cloud sync, so deleting the app removes local progress."),
+            ("Can I play offline?",
+             "Yes. Every island puzzle, undo step, and hint works offline. An internet connection is only needed when "
+             "buying or restoring Full Unlock through the App Store."),
+        ],
+    ),
+    dict(
+        slug="fliprule", name="FlipRule: Light & Shadow Tiles",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose=(
+            "FlipRule: Light & Shadow Tiles is an offline 2D tile-flipping logic puzzle where you toggle light and "
+            "shadow tiles using clean local rules to bring every board into harmony."
+        ),
+        local=[
+            "150 handcrafted light-and-shadow tile puzzles across themed chapters, starting with a free 20-level Chapter 1.",
+            "Tap tiles to flip light and shadow states under clear pattern rules with deterministic solutions.",
+            "Unlimited undo, instant restart, and built-in hints run locally on your device with no timer and no ads.",
+            "Your chapter progress, cleared boards, and settings stay on your device with no account and no cloud sync.",
+        ],
+        free=(
+            "Chapter 1 (20 levels) is free to play with no ads. A single one-time non-consumable purchase, Full Unlock "
+            "($3.99 in the US), permanently unlocks all remaining chapters and all 150 levels. Nothing renews."
+        ),
+        prices=dict(unlock="$3.99"),
+        non_consumables=[
+            ("Full Unlock", "One-time non-consumable purchase. Permanently unlocks all chapters and all 150 levels.", "$3.99"),
+        ],
+        subs=False,
+        analytics=False, crash=False, ads=False, tracking=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("What is free and what does Full Unlock include?",
+             "Chapter 1 (the first 20 levels) is completely free with no ads. Full Unlock ($3.99 in the US) is a "
+             "single one-time purchase that permanently unlocks all remaining chapters and all 150 levels."),
+            ("Are there any ads, tracking, or recurring charges?",
+             "No. FlipRule: Light & Shadow Tiles has zero ads, zero third-party ad or analytics SDKs, and zero recurring "
+             "charges. Full Unlock is paid once and never renews."),
+            ("How do I restore Full Unlock on a new phone?",
+             "Open the unlock screen and tap Restore Purchases while signed in with the same Apple Account that made "
+             "the purchase."),
+            ("Where is my progress saved?",
+             "On this device only. There is no account and no cloud sync, so deleting the app removes local progress."),
+            ("Can I play offline?",
+             "Yes. Every tile board, undo step, and hint works offline. An internet connection is only needed when "
+             "buying or restoring Full Unlock through the App Store."),
+        ],
+    ),
 ]
 
 
@@ -2831,6 +2961,9 @@ def terms(app: dict) -> str:
         if upfront else
         " A refunded purchase stops unlocking Pro; work you already saved on the device is kept."
         if app.get("subs", True) else
+        " If Apple refunds a purchase, that entitlement is removed from your Apple Account and locked chapters return "
+        "to the free tier. Your saved progress stays on the phone."
+        if app.get("non_consumables") and not app["ads"] else
         " If Apple refunds a purchase, that entitlement is removed from your Apple Account (for example, refunding "
         "Remove Ads can allow banners and interstitials to return). Your saved progress stays on the phone."
         if app.get("non_consumables") else
