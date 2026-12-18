@@ -2880,6 +2880,118 @@ APPS = [
              "is only needed when buying or restoring Full Unlock through the App Store."),
         ],
     ),
+    dict(
+        slug="brewpack", name="Brew Pack: Tray Sort",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose=(
+            "Brew Pack: Tray Sort (Bundle ID: com.xcapeai.game.brewpack) is a 100% offline 2D cafe tray-sorting "
+            "puzzle game where you arrange warm drinks and pastries into wooden carrier trays, complete order chains, "
+            "and play completely ad-free."
+        ),
+        local=[
+            "Handcrafted cafe tray-sorting puzzles across themed chapters, starting with a Free Starter Chapter 1 completely free with zero ads.",
+            "Tactile wooden carrier trays, color-matched beverage orders, satisfying pack chains, and relaxed offline gameplay with no energy gates.",
+            "100% offline gameplay with zero ads, zero AdMob, zero App Tracking Transparency (ATT) prompts, zero analytics SDKs, zero tracking, and App Privacy declared as Data Not Collected.",
+            "Your chapter progress, best scores, cleared orders, and audio or haptics settings stay locally on your device with no account and no cloud sync.",
+        ],
+        lines=[
+            "<p><strong>Data Not Collected (100% offline).</strong> Brew Pack: Tray Sort contains zero ads, zero "
+            "AdMob or third-party advertising SDKs, zero App Tracking Transparency (ATT) requests, zero analytics "
+            "or crash-reporting SDKs, and zero cross-app tracking. Gameplay runs entirely offline on your device.</p>",
+        ],
+        free=(
+            "Free Starter: Chapter 1 is free to play with zero ads. One optional one-time non-consumable In-App "
+            "Purchase, Full Unlock (<code>com.xcapeai.game.brewpack.full</code>, $3.99 in the US), permanently "
+            "unlocks all remaining chapters and full game content. Nothing renews and there are no recurring charges."
+        ),
+        prices=dict(unlock="$3.99"),
+        non_consumables=[
+            (
+                "Full Unlock (<code>com.xcapeai.game.brewpack.full</code>)",
+                "One-time non-consumable purchase. Permanently unlocks all remaining chapters and full game content.",
+                "$3.99",
+            ),
+        ],
+        subs=False,
+        analytics=False, crash=False, ads=False, tracking=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("What is free and what does Full Unlock include?",
+             "Chapter 1 is completely free with zero ads. Full Unlock (com.xcapeai.game.brewpack.full, $3.99 in the "
+             "US) is a single one-time non-consumable purchase that permanently unlocks all remaining chapters and "
+             "full game content."),
+            ("Are there any ads, tracking, analytics, or recurring fees?",
+             "No. Brew Pack: Tray Sort is 100% offline with zero ads, zero AdMob, zero ATT tracking, zero analytics "
+             "SDKs, Data Not Collected, and zero recurring fees. Full Unlock is paid once and never renews."),
+            ("How do I restore Full Unlock on a new device?",
+             "Open Settings or the Unlock sheet and tap Restore Purchases while signed in with the same Apple "
+             "Account that made the purchase."),
+            ("Where is my progress saved?",
+             "Locally on this device only. There is no account and no cloud sync, so deleting the app removes local "
+             "progress and best scores."),
+            ("Can I play offline?",
+             "Yes. Every chapter and tray-sorting puzzle runs 100% offline. An internet connection is only needed "
+             "when buying or restoring Full Unlock through the App Store."),
+        ],
+    ),
+    dict(
+        slug="pocketpack", name="Pocket Pack: Dice & Relics",
+        email="support@xcape.build",
+        updated="18 December 2026",
+        purpose=(
+            "Pocket Pack: Dice & Relics (Bundle ID: com.xcapeai.game.pocketpack) is a 100% offline 2D tactical "
+            "dice-and-relic puzzle game where you organize relics inside your travel pack, assign dice rolls to "
+            "trigger synergy chains, and play completely ad-free."
+        ),
+        local=[
+            "Handcrafted dice-and-relic challenges across themed chapters, starting with a Free Starter Chapter 1 completely free with zero ads.",
+            "Tactical travel pack arrangement, custom dice placement, relic synergy chains, and offline play with no energy gates.",
+            "100% offline gameplay with zero ads, zero AdMob, zero App Tracking Transparency (ATT) prompts, zero analytics SDKs, zero tracking, and App Privacy declared as Data Not Collected.",
+            "Your chapter progress, unlocked relics, best runs, and audio or haptics settings stay locally on your device with no account and no cloud sync.",
+        ],
+        lines=[
+            "<p><strong>Data Not Collected (100% offline).</strong> Pocket Pack: Dice &amp; Relics contains zero ads, "
+            "zero AdMob or third-party advertising SDKs, zero App Tracking Transparency (ATT) requests, zero analytics "
+            "or crash-reporting SDKs, and zero cross-app tracking. Gameplay runs entirely offline on your device.</p>",
+        ],
+        free=(
+            "Free Starter: Chapter 1 is free to play with zero ads. One optional one-time non-consumable In-App "
+            "Purchase, Full Unlock (<code>com.xcapeai.game.pocketpack.full</code>, $3.99 in the US), permanently "
+            "unlocks all remaining chapters and full game content. Nothing renews and there are no recurring charges."
+        ),
+        prices=dict(unlock="$3.99"),
+        non_consumables=[
+            (
+                "Full Unlock (<code>com.xcapeai.game.pocketpack.full</code>)",
+                "One-time non-consumable purchase. Permanently unlocks all remaining chapters and full game content.",
+                "$3.99",
+            ),
+        ],
+        subs=False,
+        analytics=False, crash=False, ads=False, tracking=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("What is free and what does Full Unlock include?",
+             "Chapter 1 is completely free with zero ads. Full Unlock (com.xcapeai.game.pocketpack.full, $3.99 in "
+             "the US) is a single one-time non-consumable purchase that permanently unlocks all remaining chapters "
+             "and full game content."),
+            ("Are there any ads, tracking, analytics, or recurring fees?",
+             "No. Pocket Pack: Dice & Relics is 100% offline with zero ads, zero AdMob, zero ATT tracking, zero "
+             "analytics SDKs, Data Not Collected, and zero recurring fees. Full Unlock is paid once and never renews."),
+            ("How do I restore Full Unlock on a new device?",
+             "Open Settings or the Unlock sheet and tap Restore Purchases while signed in with the same Apple "
+             "Account that made the purchase."),
+            ("Where is my progress saved?",
+             "Locally on this device only. There is no account and no cloud sync, so deleting the app removes local "
+             "progress and best runs."),
+            ("Can I play offline?",
+             "Yes. Every chapter, pack layout, and dice-and-relic run works 100% offline. An internet connection is "
+             "only needed when buying or restoring Full Unlock through the App Store."),
+        ],
+    ),
 ]
 
 
