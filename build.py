@@ -3111,6 +3111,74 @@ APPS = [
              "An internet connection is only needed when buying or restoring Full Unlock through the App Store."),
         ],
     ),
+    dict(
+        slug="pawclaw", name="Paw & Claw: Critter Dungeon",
+        email="support@xcape.build",
+        updated="19 December 2026",
+        purpose=(
+            "Paw & Claw: Critter Dungeon (Bundle ID: com.xcapeai.game.pawclaw, Age Rating 4+) is a 100% offline "
+            "portrait one-hand 2D claw-machine roguelike RPG where you aim a walnut-and-brass arcade claw, scoop "
+            "chunky physical toys to battle dungeon bosses, climb Endless Ascension, and play completely ad-free."
+        ),
+        local=[
+            "Free Endless core run included out of the box with zero ads, zero energy gates, and unlimited offline runs.",
+            "Deterministic 60Hz 2D claw tank physics, 8 physical toys, 10 handcrafted dungeon floors plus Endless Ascension, atomic Mid-Run Auto-Save, and 24 offline-first Apple Game Center Achievements (1,000 points) & 3 Leaderboards.",
+            "100% Play Offline gameplay with zero third-party ads, zero AdMob, zero App Tracking Transparency (ATT) prompts, zero analytics or tracking SDKs, and App Privacy declared as Data Not Collected.",
+            "Your Mid-Run Auto-Save, high scores, toy collection, local achievement progress, unlocked Critter Heroes, and audio or haptics settings stay locally on your device. Optional Apple Game Center achievements and leaderboards sync silently through Apple's GKLocalPlayer only when you choose to sign in to Game Center and a network connection is available.",
+        ],
+        lines=[
+            "<p><strong>Data Not Collected (100% Play Offline).</strong> Paw &amp; Claw: Critter Dungeon contains zero "
+            "third-party ads, zero AdMob or advertising SDKs, zero App Tracking Transparency (ATT) requests, zero "
+            "third-party analytics or crash-reporting SDKs, and zero cross-app tracking. Gameplay runs 100% offline on "
+            "your device; optional Apple Game Center Achievements and Leaderboards are managed solely by Apple when "
+            "you are signed in to Game Center.</p>",
+        ],
+        free=(
+            "Free Endless: the core 10-floor Critter Dungeon run with Sir Barks and unlimited Endless Ascension are "
+            "completely free to play with zero ads. One optional single one-time non-consumable In-App Purchase, "
+            "Full Unlock (<code>com.xcapeai.game.pawclaw.full</code>, $3.99 in the US), permanently unlocks 3 "
+            "additional Critter Heroes, 4 Starter Toy Tank Loadouts, Endless Ascension Modifiers, and Daily Claw Seed "
+            "Mode. Paid once — permanent unlock."
+        ),
+        prices=dict(unlock="$3.99"),
+        non_consumables=[
+            (
+                "Full Unlock (<code>com.xcapeai.game.pawclaw.full</code>)",
+                "Single one-time non-consumable purchase. Permanently unlocks 3 additional Critter Heroes, 4 Starter Toy Tank Loadouts, Endless Ascension Modifiers, and Daily Claw Seed Mode.",
+                "$3.99",
+            ),
+        ],
+        refund_unit="critter heroes, toy loadouts, and daily claw seed mode",
+        subs=False,
+        analytics=False, crash=False, ads=False, tracking=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("What is free and what does Full Unlock include?",
+             "The core 10-floor dungeon run with Sir Barks and unlimited Endless Ascension are completely free to play "
+             "with zero ads. Full Unlock (com.xcapeai.game.pawclaw.full, $3.99 in the US) is a single one-time "
+             "non-consumable purchase that permanently unlocks 3 additional Critter Heroes, 4 Starter Toy Tank "
+             "Loadouts, Endless Ascension Modifiers, and Daily Claw Seed Mode."),
+            ("Are there any ads, third-party tracking, or ongoing fees?",
+             "No. Paw & Claw: Critter Dungeon is 100% Play Offline (rated 4+) with zero third-party ads, zero AdMob, "
+             "zero ATT tracking, zero third-party analytics SDKs, and App Privacy declared as Data Not Collected. "
+             "Full Unlock is a single one-time purchase paid once."),
+            ("How do Apple Game Center Achievements and Leaderboards work offline?",
+             "All 24 achievements (1,000 points) and 3 leaderboards are tracked locally on your device first so you "
+             "can earn them in airplane mode. If you are signed in to Apple Game Center, queued unlocks sync silently "
+             "through Apple's GameKit the next time your device is online."),
+            ("How does Mid-Run Auto-Save work?",
+             "Your current floor, HP, claw tank toys, deck, and score are saved atomically on your device after every "
+             "claw drop and floor clear, so you can close the app and resume right where you left off."),
+            ("How do I restore Full Unlock on a new device?",
+             "Open Settings or the Full Unlock sheet and tap Restore Purchases while signed in with the same Apple "
+             "Account that made the original one-time purchase."),
+            ("Can I play completely offline?",
+             "Yes. Free Endless runs, all unlocked Critter Heroes, Toy Tank Loadouts, Daily Claw Seeds, and local "
+             "achievement tracking work 100% offline. An internet connection is only needed when buying or restoring "
+             "Full Unlock through the App Store or syncing optional Apple Game Center scores."),
+        ],
+    ),
 ]
 
 
