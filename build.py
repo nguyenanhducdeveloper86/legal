@@ -2992,6 +2992,64 @@ APPS = [
              "only needed when buying or restoring Full Unlock through the App Store."),
         ],
     ),
+    dict(
+        slug="sunburstpin", name="Sunburst Pin: Endless Ricochet",
+        email="support@xcape.build",
+        updated="19 December 2026",
+        purpose=(
+            "Sunburst Pin: Endless Ricochet (Bundle ID: com.xcapeai.game.sunburstpin) is a 100% offline 2D "
+            "endless pin-ricochet arcade game where you launch sunlit orbs across handcrafted pin boards, "
+            "chain ricochet combos, and play completely ad-free."
+        ),
+        local=[
+            "Free Endless ricochet mode included out of the box with zero ads, zero energy gates, and unlimited offline runs.",
+            "Tactile pin-board physics, combo multipliers, and optional Full Unlock content including Orb Loadouts, Daily Modes, Custom Boards, and 2x Turbo speed.",
+            "100% offline gameplay with zero ads, zero AdMob, zero App Tracking Transparency (ATT) prompts, zero analytics SDKs, zero tracking, and App Privacy declared as Data Not Collected.",
+            "Your high scores, unlocked loadouts, custom boards, daily mode records, and audio or haptics settings stay locally on your device with no account and no cloud sync.",
+        ],
+        lines=[
+            "<p><strong>Data Not Collected (100% offline).</strong> Sunburst Pin: Endless Ricochet contains zero ads, "
+            "zero AdMob or third-party advertising SDKs, zero App Tracking Transparency (ATT) requests, zero analytics "
+            "or crash-reporting SDKs, and zero cross-app tracking. Gameplay runs entirely offline on your device.</p>",
+        ],
+        free=(
+            "Free Endless: the core Endless Ricochet mode is completely free to play with zero ads. One optional "
+            "one-time non-consumable In-App Purchase, Full Unlock "
+            "(<code>com.xcapeai.game.sunburstpin.full</code>, $3.99 in the US), permanently unlocks Orb Loadouts, "
+            "Daily Modes, Custom Boards, and 2x Turbo. Nothing renews and there are no recurring charges."
+        ),
+        prices=dict(unlock="$3.99"),
+        non_consumables=[
+            (
+                "Full Unlock (<code>com.xcapeai.game.sunburstpin.full</code>)",
+                "One-time non-consumable purchase. Permanently unlocks Orb Loadouts, Daily Modes, Custom Boards, and 2x Turbo.",
+                "$3.99",
+            ),
+        ],
+        refund_unit="modes and loadouts",
+        subs=False,
+        analytics=False, crash=False, ads=False, tracking=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("What is free and what does Full Unlock include?",
+             "The core Endless Ricochet mode is completely free to play with zero ads. Full Unlock "
+             "(com.xcapeai.game.sunburstpin.full, $3.99 in the US) is a single one-time non-consumable purchase "
+             "that permanently unlocks Orb Loadouts, Daily Modes, Custom Boards, and 2x Turbo."),
+            ("Are there any ads, tracking, analytics, or recurring fees?",
+             "No. Sunburst Pin: Endless Ricochet is 100% offline with zero ads, zero AdMob, zero ATT tracking, "
+             "zero analytics SDKs, Data Not Collected, and zero recurring fees. Full Unlock is paid once and never renews."),
+            ("How do I restore Full Unlock on a new device?",
+             "Open Settings or the Unlock sheet and tap Restore Purchases while signed in with the same Apple "
+             "Account that made the purchase."),
+            ("Where is my progress saved?",
+             "Locally on this device only. There is no account and no cloud sync, so deleting the app removes local "
+             "high scores, custom boards, and settings."),
+            ("Can I play offline?",
+             "Yes. Endless Ricochet, Orb Loadouts, Daily Modes, Custom Boards, and 2x Turbo all run 100% offline. "
+             "An internet connection is only needed when buying or restoring Full Unlock through the App Store."),
+        ],
+    ),
 ]
 
 
