@@ -3179,6 +3179,76 @@ APPS = [
              "Full Unlock through the App Store or syncing optional Apple Game Center scores."),
         ],
     ),
+    dict(
+        slug="brawlpaws", name="Brawl Paws: Merge Squad",
+        email="support@xcape.build",
+        updated="19 December 2026",
+        purpose=(
+            "Brawl Paws: Merge Squad (Bundle ID: com.xcapeai.game.brawlpaws, Age Rating 4+) is a 100% offline "
+            "portrait one-hand 2D critter merge auto-battle game where you summon storybook animal squads onto a "
+            "warm 3x4 oak grid, merge identical critters up to Level 4 Apex forms, defend the Timber Castle Gate "
+            "through 20 core waves and unlimited Endless Ascension, and play completely ad-free."
+        ),
+        local=[
+            "Free Endless core run included out of the box with Commander Quack, zero ads, zero pay-to-win walls, zero stamina timers, and unlimited offline runs.",
+            "Deterministic 3x4 oak merge grid with Merge-Pair Pity, 8 critter lineages evolving from Lv.1 to Lv.4 Apex, 20 handcrafted core waves plus infinite Endless Ascension, atomic Mid-Run Auto-Save, and 25 offline-first Apple Game Center Achievements (1,000 points) & 3 Leaderboards.",
+            "100% Play Offline gameplay with zero third-party ads, zero AdMob, zero App Tracking Transparency (ATT) prompts, zero analytics or tracking SDKs, and App Privacy declared as Data Not Collected.",
+            "Your Mid-Run Auto-Save, high scores, critter collection, local achievement progress, unlocked Critter Commanders, and audio or haptics settings stay locally on your device. Optional Apple Game Center achievements and leaderboards sync silently through Apple's GKLocalPlayer only when you choose to sign in to Game Center and a network connection is available.",
+        ],
+        lines=[
+            "<p><strong>Data Not Collected (100% Play Offline).</strong> Brawl Paws: Merge Squad contains zero "
+            "third-party ads, zero AdMob or advertising SDKs, zero App Tracking Transparency (ATT) requests, zero "
+            "third-party analytics or crash-reporting SDKs, and zero cross-app tracking. Gameplay runs 100% offline on "
+            "your device; optional Apple Game Center Achievements and Leaderboards are managed solely by Apple when "
+            "you are signed in to Game Center.</p>",
+        ],
+        free=(
+            "Free Endless: the core 20-wave Meadow defense run with Commander Quack and unlimited Endless Ascension "
+            "are completely free to play with zero ads. One optional single one-time non-consumable In-App Purchase, "
+            "Full Unlock (<code>com.xcapeai.game.brawlpaws.full</code>, $3.99 in the US), permanently unlocks all 4 "
+            "Critter Commanders, Endless Boss Rush Mode, Daily Squad Seed Mode, and 2x Battle Speed. Paid once — "
+            "permanent unlock."
+        ),
+        prices=dict(unlock="$3.99"),
+        non_consumables=[
+            (
+                "Full Unlock (<code>com.xcapeai.game.brawlpaws.full</code>)",
+                "Single one-time non-consumable purchase. Permanently unlocks all 4 Critter Commanders, Endless Boss Rush Mode, Daily Squad Seed Mode, and 2x Battle Speed.",
+                "$3.99",
+            ),
+        ],
+        refund_unit="critter commanders, endless boss rush mode, daily squad seed mode, and 2x battle speed",
+        subs=False,
+        analytics=False, crash=False, ads=False, tracking=False,
+        disclaimer=None,
+        export=False,
+        faq=[
+            ("What is free and what does Full Unlock include?",
+             "The core 20-wave run with Commander Quack and unlimited Endless Ascension are completely free to play "
+             "with zero ads. Full Unlock (com.xcapeai.game.brawlpaws.full, $3.99 in the US) is a single one-time "
+             "non-consumable purchase that permanently unlocks all 4 Critter Commanders, Endless Boss Rush Mode, "
+             "Daily Squad Seed Mode, and 2x Battle Speed."),
+            ("Are there any ads, third-party tracking, or ongoing fees?",
+             "No. Brawl Paws: Merge Squad is 100% Play Offline (rated 4+) with zero third-party ads, zero AdMob, "
+             "zero ATT tracking, zero third-party analytics SDKs, and App Privacy declared as Data Not Collected. "
+             "Full Unlock is a single one-time purchase paid once."),
+            ("How do Apple Game Center Achievements and Leaderboards work offline?",
+             "All 25 achievements (1,000 points) and 3 leaderboards are tracked locally on your device first so you "
+             "can earn them in airplane mode. If you are signed in to Apple Game Center, queued unlocks sync silently "
+             "through Apple's GameKit the next time your device is online."),
+            ("How does Mid-Run Auto-Save work?",
+             "Your current wave, Timber Castle Gate HP, 3x4 oak grid squad, Battle Gold, drafted perks, and score "
+             "are saved atomically on your device after every wave and perk pick, so you can close the app and resume "
+             "right where you left off."),
+            ("How do I restore Full Unlock on a new device?",
+             "Open Settings or the Full Unlock sheet and tap Restore Purchases while signed in with the same Apple "
+             "Account that made the original one-time purchase."),
+            ("Can I play completely offline?",
+             "Yes. Free Endless runs, all unlocked Critter Commanders, Boss Rush, Daily Squad Seeds, 2x Battle Speed, "
+             "and local achievement tracking work 100% offline. An internet connection is only needed when buying or "
+             "restoring Full Unlock through the App Store or syncing optional Apple Game Center scores."),
+        ],
+    ),
 ]
 
 
