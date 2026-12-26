@@ -2,36 +2,57 @@
 <style>:root{color-scheme:light dark}body{font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 5rem}h1{font-size:1.9rem;margin:0 0 1rem}h2{font-size:1.25rem;margin:2.2rem 0 .6rem}h3{font-size:1.05rem;margin:1.6rem 0 .4rem}p,li{margin:0 0 .8rem}code{font-size:.9em}nav a{margin-right:1rem}a{color:#0b62d6}</style></head><body>
 <nav><a href="/legal/duckcut/privacy/">Privacy</a><a href="/legal/duckcut/support/">Support</a><a href="/legal/duckcut/terms/">Subscription terms</a></nav>
 <h1>DuckCut privacy policy / Chính sách quyền riêng tư</h1>
-<p>Last updated: 2026-10-27</p>
+<p>Last updated: 2026-12-26</p>
 <h2>English</h2>
-<p>DuckCut edits photos, videos and audio locally by default. Your projects and edit recipes are stored on your device.</p>
-<p><strong>Local editing.</strong> DuckCut has no advertising SDK or advertising identifier. Local editing does not upload your media, edits, prompts or masks. Local diagnostics use a closed set of events; they are not a third-party analytics feed.</p>
-<p><strong>AI and separate consent.</strong> On-device AI runs locally with an installed, compatible model. Optional cloud AI, when configured, requires separate explicit consent before a request. A cloud request sends your prompt, selected input image or mask, job identifier, and consent receipt (including its digest and timestamp) to the configured backend and AI processing service. Declining consent sends none of those inputs. Remote processing is not on-device processing.</p>
+<p>DuckCut edits photos, videos and audio on your device. Your projects and edit recipes are stored on your device.</p>
+<p><strong>Local editing.</strong> DuckCut has no advertising SDK or advertising identifier. Local editing does not upload your media, edits, prompts or masks.</p>
+<p><strong>Usage events and crash reports.</strong> DuckCut sends usage events (for example "a filter was used" or "an export finished"), crash reports and performance data to Google Firebase, tied to a random app-instance identifier and not to your name, account or contact details. Events carry only fixed labels such as a tool or filter name. <strong>Your photos, videos, audio, text and prompts are never part of them.</strong> You can turn usage events off in Profile &gt; Privacy and data. Home banners are downloaded from Firebase and from the web address of the banner image.</p>
+<p><strong>AI.</strong> AI features in this version run on your device. This version does not send your photos, videos or prompts to a cloud AI service. If a future version offers optional cloud processing, it will ask for separate explicit consent before a request, and declining will send none of your inputs.</p>
+<p><strong>Approximate location and diagnostics.</strong> Our service providers may infer a country or city from an IP address for analytics. DuckCut does not request GPS access. Firebase also receives technical diagnostics about the app, device and SDK operation to help identify failures and improve reliability.</p>
+<p><strong>Mirror.</strong> After both people accept, two nearby phones exchange their device names and share a live camera preview over an encrypted local connection. The preview does not pass through DuckCut servers. The photographer can choose to send a finished photo directly to the other phone. Stop sharing from the camera or leave the camera screen to disconnect.</p>
+<p><strong>Pose guides.</strong> DuckCut processes body positions on your device. Live guidance does not save those positions. Reference images and saved cut-outs, including joint positions for a saved pose, stay in the app on this device. They are excluded from device backups. Delete a saved pose to remove its associated files.</p>
 <p><strong>Network use.</strong> DuckCut uses the network for:</p>
 <ul>
-<li>downloading an AI model you chose to install;</li>
-<li>a backup, publish or share action you started yourself;</li>
+<li>a share action you started yourself;</li>
+<li>a nearby Mirror session you accept;</li>
 <li>verifying a purchase with the App Store;</li>
-<li>an optional cloud AI request for which you gave separate consent.</li>
+<li>usage events, crash reports and Home content, through Google Firebase.</li>
 </ul>
-<p>Ordinary editing does not upload your media. Cloud AI, backup, publish and sharing are separate actions. App Store purchases are handled by Apple; remote AI requests are handled by the configured service. To validate subscriptions and measure how they perform, DuckCut shares your App Store purchase history with RevenueCat, a subscription service, under an anonymous identifier that is not tied to your name or contact details. No media, edits or prompts are sent to RevenueCat.</p>
-<p><strong>Purchases.</strong> DuckCut Pro is sold as a monthly or yearly subscription, or as a one-time lifetime purchase, through the App Store. There are no credits and no per-use charges. Payment, renewal, cancellation and refunds are handled by the store under your store account. Cancelling keeps your edits and any finished exports; features that need Pro stop being available for new work when a subscription ends or a purchase is refunded.</p>
-<p><strong>Storage.</strong> Your projects, media copies and installed models live in the app&#x27;s own storage on your device. Deleting the app deletes them. An export you saved to your photo library is yours and is not affected.</p>
-<p><strong>Children.</strong> DuckCut is not directed at children. Do not use optional cloud processing to send children&#x27;s personal data.</p>
-<h2>Tiếng Việt</h2>
-<p>DuckCut mặc định chỉnh sửa ảnh, video và âm thanh ngay trên thiết bị. Dự án và công thức chỉnh sửa được lưu trên máy của bạn.</p>
-<p><strong>Chỉnh sửa cục bộ.</strong> DuckCut không có SDK quảng cáo hoặc mã nhận dạng quảng cáo. Chỉnh sửa cục bộ không tải phương tiện, chỉnh sửa, câu lệnh hoặc mặt nạ lên mạng. Chẩn đoán cục bộ dùng tập sự kiện giới hạn; không gửi dữ liệu cho dịch vụ phân tích bên thứ ba.</p>
-<p><strong>AI và sự đồng ý riêng.</strong> AI trên thiết bị chạy cục bộ với mô hình tương thích đã cài đặt. AI đám mây tùy chọn, khi được cấu hình, yêu cầu bạn đồng ý riêng trước khi gửi yêu cầu. Yêu cầu đám mây gửi câu lệnh, ảnh hoặc mặt nạ đầu vào đã chọn, mã công việc và biên nhận đồng ý (gồm mã băm và thời gian) đến máy chủ và dịch vụ xử lý AI đã cấu hình. Nếu không đồng ý, các đầu vào này không được gửi. Xử lý từ xa không phải xử lý trên thiết bị.</p>
+<p>Editing does not upload your media. App Store purchases are handled by Apple. To validate subscriptions and measure how they perform, DuckCut shares your App Store purchase history with RevenueCat, a subscription service, under an anonymous identifier that is not tied to your name or contact details. No media, edits or prompts are sent to RevenueCat.</p>
+<p><strong>Purchases.</strong> DuckCut Pro is sold as a monthly or yearly subscription, or as a one-time lifetime
+purchase, through the App Store. There are no credits and no per-use charges. Payment, renewal,
+cancellation and refunds are handled by the store under your store account. Cancelling keeps your
+edits and any finished exports; features that need Pro stop being available for new work when a
+subscription ends or a purchase is refunded.</p>
+<p><strong>Storage.</strong> Your projects, media copies and saved stickers live in the app's own storage on
+your device. Deleting the app deletes them. An export you saved to your photo library is yours
+and is not affected.</p>
+<p><strong>Children.</strong> DuckCut is not directed at children.</p>
+<p><strong>Contact.</strong> Questions about this policy: <a href="mailto:support@xcape.build">support@xcape.build</a></p>
+<section lang="vi"><h2>Tiếng Việt</h2>
+<p>DuckCut chỉnh sửa ảnh, video và âm thanh ngay trên thiết bị. Dự án và công thức chỉnh sửa được lưu trên máy của bạn.</p>
+<p><strong>Chỉnh sửa cục bộ.</strong> DuckCut không có SDK quảng cáo hoặc mã nhận dạng quảng cáo. Chỉnh sửa cục bộ không tải phương tiện, chỉnh sửa, câu lệnh hoặc mặt nạ lên mạng.</p>
+<p><strong>Sự kiện sử dụng và báo cáo lỗi.</strong> DuckCut gửi sự kiện sử dụng (ví dụ "đã dùng một bộ lọc" hoặc "xuất xong"), báo cáo lỗi và dữ liệu hiệu năng tới Google Firebase, gắn với một mã ngẫu nhiên của bản cài đặt, không gắn với tên, tài khoản hay thông tin liên hệ của bạn. Sự kiện chỉ chứa nhãn cố định như tên công cụ hoặc bộ lọc. <strong>Ảnh, video, âm thanh, nội dung chữ và câu lệnh của bạn không bao giờ nằm trong đó.</strong> Bạn có thể tắt sự kiện sử dụng ở Hồ sơ &gt; Riêng tư và dữ liệu. Banner ở Trang chủ được tải từ Firebase và từ địa chỉ web của ảnh banner.</p>
+<p><strong>AI.</strong> Các tính năng AI trong phiên bản này chạy ngay trên thiết bị. Phiên bản này không gửi ảnh, video hay câu lệnh của bạn tới dịch vụ AI đám mây. Nếu một phiên bản sau có xử lý đám mây tùy chọn, ứng dụng sẽ xin bạn đồng ý riêng trước khi gửi yêu cầu; nếu bạn không đồng ý, không đầu vào nào được gửi.</p>
+<p><strong>Vị trí gần đúng và chẩn đoán.</strong> Nhà cung cấp dịch vụ có thể suy ra quốc gia hoặc thành phố từ địa chỉ IP để phân tích. DuckCut không yêu cầu quyền truy cập GPS. Firebase cũng nhận thông tin kỹ thuật về ứng dụng, thiết bị và hoạt động của SDK để phát hiện lỗi và cải thiện độ ổn định.</p>
+<p><strong>Chế độ Gương (Mirror).</strong> Khi cả hai người đồng ý, hai điện thoại ở gần nhau trao đổi tên thiết bị và chia sẻ hình ảnh trực tiếp từ camera qua kết nối nội bộ được mã hoá. Hình ảnh xem trước không đi qua máy chủ DuckCut. Người chụp có thể chọn gửi ảnh đã chụp trực tiếp sang máy kia. Bạn có thể dừng chia sẻ trong camera hoặc rời màn hình camera để ngắt kết nối.</p>
+<p><strong>Hướng dẫn tạo dáng.</strong> DuckCut xử lý tư thế trên thiết bị. Ứng dụng không lưu vị trí các khớp khi hướng dẫn trực tiếp. Ảnh tham khảo và dáng đã tách, bao gồm vị trí khớp của dáng đã lưu, được giữ trong ứng dụng trên máy này và không nằm trong bản sao lưu thiết bị. Khi bạn xoá dáng, ứng dụng xoá các tệp đi kèm.</p>
 <p><strong>Việc dùng mạng.</strong> DuckCut dùng mạng cho:</p>
 <ul>
-<li>tải một model AI mà bạn chọn cài;</li>
-<li>thao tác sao lưu, đăng hoặc chia sẻ do bạn tự bắt đầu;</li>
+<li>thao tác chia sẻ do bạn tự bắt đầu;</li>
+<li>phiên Gương với thiết bị ở gần mà bạn đồng ý tham gia;</li>
 <li>xác minh giao dịch với App Store;</li>
-<li>yêu cầu AI đám mây tùy chọn mà bạn đã đồng ý riêng.</li>
+<li>sự kiện sử dụng, báo cáo lỗi và nội dung Trang chủ, qua Google Firebase.</li>
 </ul>
-<p>Chỉnh sửa thông thường không tải phương tiện lên mạng. AI đám mây, sao lưu, đăng và chia sẻ là các thao tác riêng. Apple xử lý giao dịch App Store; dịch vụ đã cấu hình xử lý yêu cầu AI từ xa. Để xác minh giao dịch và đo hiệu quả gói đăng ký, DuckCut chia sẻ lịch sử mua hàng App Store với RevenueCat bằng mã định danh ẩn danh, không gắn với tên hoặc thông tin liên hệ của bạn. Không gửi ảnh, video, chỉnh sửa hoặc câu lệnh cho RevenueCat.</p>
-<p><strong>Giao dịch mua.</strong> DuckCut Pro được bán theo tháng, theo năm hoặc mua một lần để sử dụng vĩnh viễn qua App Store. Không có credit hoặc phí theo lượt. Apple xử lý thanh toán, gia hạn, huỷ và hoàn tiền theo tài khoản cửa hàng của bạn. Huỷ đăng ký không xoá chỉnh sửa hay tệp đã xuất; tính năng Pro không còn dùng được cho công việc mới khi đăng ký kết thúc hoặc giao dịch bị hoàn tiền.</p>
-<p><strong>Lưu trữ.</strong> Dự án, bản sao nội dung và model đã cài nằm trong vùng lưu trữ của ứng dụng trên thiết bị. Xoá ứng dụng là xoá chúng. Tệp bạn đã lưu vào thư viện ảnh là của bạn và không bị ảnh hưởng.</p>
-<p><strong>Trẻ em.</strong> DuckCut không hướng tới trẻ em. Không dùng xử lý đám mây tùy chọn để gửi dữ liệu cá nhân của trẻ em.</p>
-<p style="opacity:.6;margin-top:3rem">Contact: <a href="mailto:support@xcape.build">support@xcape.build</a></p>
+<p>Việc chỉnh sửa không tải phương tiện lên mạng. Apple xử lý giao dịch App Store. Để xác minh giao dịch và đo hiệu quả gói đăng ký, DuckCut chia sẻ lịch sử mua hàng App Store với RevenueCat bằng mã định danh ẩn danh, không gắn với tên hoặc thông tin liên hệ của bạn. Không gửi ảnh, video, chỉnh sửa hoặc câu lệnh cho RevenueCat.</p>
+<p><strong>Giao dịch mua.</strong> DuckCut Pro được bán theo tháng, theo năm hoặc mua một lần để sử dụng vĩnh viễn
+qua App Store. Không có credit hoặc phí theo lượt. Apple xử lý thanh toán, gia hạn, huỷ và hoàn tiền
+theo tài khoản cửa hàng của bạn. Huỷ đăng ký không xoá chỉnh sửa hay tệp đã xuất; tính năng Pro không
+còn dùng được cho công việc mới khi đăng ký kết thúc hoặc giao dịch bị hoàn tiền.</p>
+<p><strong>Lưu trữ.</strong> Dự án, bản sao nội dung và nhãn dán đã lưu nằm trong vùng lưu trữ của ứng dụng trên
+thiết bị. Xoá ứng dụng là xoá chúng. Tệp bạn đã lưu vào thư viện ảnh là của bạn và không bị ảnh
+hưởng.</p>
+<p><strong>Trẻ em.</strong> DuckCut không hướng tới trẻ em.</p>
+<p><strong>Liên hệ.</strong> Câu hỏi về chính sách này: <a href="mailto:support@xcape.build">support@xcape.build</a></p>
+</section>
 </body></html>
